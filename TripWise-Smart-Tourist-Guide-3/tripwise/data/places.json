@@ -1,0 +1,8258 @@
+{
+ "meta": {
+  "app": "TripWise – Smart Tourist Guide",
+  "region": "Tamil Nadu (all 38 districts)",
+  "demoLocation": {
+   "lat": 10.79,
+   "lng": 78.7,
+   "label": "Tiruchirappalli (centre of TN)"
+  },
+  "note": "Attractions are real (coordinates approximate). Restaurants, hotels, ATMs and phone numbers are fictional sample data.",
+  "counts": {
+   "districts": 38,
+   "attractions": 95,
+   "restaurants": 79,
+   "services": 152
+  }
+ },
+ "districts": [
+  {
+   "key": "ariyalur",
+   "name": {
+    "en": "Ariyalur",
+    "ta": "அரியலூர்",
+    "hi": "अरियलूर"
+   },
+   "lat": 11.14,
+   "lng": 79.08
+  },
+  {
+   "key": "chengalpattu",
+   "name": {
+    "en": "Chengalpattu",
+    "ta": "செங்கல்பட்டு",
+    "hi": "चेंगलपट्टू"
+   },
+   "lat": 12.69,
+   "lng": 79.98
+  },
+  {
+   "key": "chennai",
+   "name": {
+    "en": "Chennai",
+    "ta": "சென்னை",
+    "hi": "चेन्नई"
+   },
+   "lat": 13.08,
+   "lng": 80.27
+  },
+  {
+   "key": "coimbatore",
+   "name": {
+    "en": "Coimbatore",
+    "ta": "கோயம்புத்தூர்",
+    "hi": "कोयंबटूर"
+   },
+   "lat": 11.02,
+   "lng": 76.96
+  },
+  {
+   "key": "cuddalore",
+   "name": {
+    "en": "Cuddalore",
+    "ta": "கடலூர்",
+    "hi": "कडलूर"
+   },
+   "lat": 11.75,
+   "lng": 79.75
+  },
+  {
+   "key": "dharmapuri",
+   "name": {
+    "en": "Dharmapuri",
+    "ta": "தர்மபுரி",
+    "hi": "धर्मपुरी"
+   },
+   "lat": 12.13,
+   "lng": 78.16
+  },
+  {
+   "key": "dindigul",
+   "name": {
+    "en": "Dindigul",
+    "ta": "திண்டுக்கல்",
+    "hi": "डिंडीगुल"
+   },
+   "lat": 10.36,
+   "lng": 77.98
+  },
+  {
+   "key": "erode",
+   "name": {
+    "en": "Erode",
+    "ta": "ஈரோடு",
+    "hi": "इरोड"
+   },
+   "lat": 11.34,
+   "lng": 77.72
+  },
+  {
+   "key": "kallakurichi",
+   "name": {
+    "en": "Kallakurichi",
+    "ta": "கள்ளக்குறிச்சி",
+    "hi": "कल्लाकुरिचि"
+   },
+   "lat": 11.74,
+   "lng": 78.96
+  },
+  {
+   "key": "kancheepuram",
+   "name": {
+    "en": "Kancheepuram",
+    "ta": "காஞ்சிபுரம்",
+    "hi": "कांचीपुरम"
+   },
+   "lat": 12.84,
+   "lng": 79.7
+  },
+  {
+   "key": "kanyakumari",
+   "name": {
+    "en": "Kanyakumari",
+    "ta": "கன்னியாகுமரி",
+    "hi": "कन्याकुमारी"
+   },
+   "lat": 8.09,
+   "lng": 77.54
+  },
+  {
+   "key": "karur",
+   "name": {
+    "en": "Karur",
+    "ta": "கரூர்",
+    "hi": "करूर"
+   },
+   "lat": 10.96,
+   "lng": 78.08
+  },
+  {
+   "key": "krishnagiri",
+   "name": {
+    "en": "Krishnagiri",
+    "ta": "கிருஷ்ணகிரி",
+    "hi": "कृष्णगिरि"
+   },
+   "lat": 12.52,
+   "lng": 78.21
+  },
+  {
+   "key": "madurai",
+   "name": {
+    "en": "Madurai",
+    "ta": "மதுரை",
+    "hi": "मदुरै"
+   },
+   "lat": 9.93,
+   "lng": 78.12
+  },
+  {
+   "key": "mayiladuthurai",
+   "name": {
+    "en": "Mayiladuthurai",
+    "ta": "மயிலாடுதுறை",
+    "hi": "मयिलादुतुरै"
+   },
+   "lat": 11.1,
+   "lng": 79.65
+  },
+  {
+   "key": "nagapattinam",
+   "name": {
+    "en": "Nagapattinam",
+    "ta": "நாகப்பட்டினம்",
+    "hi": "नागपट्टिनम"
+   },
+   "lat": 10.77,
+   "lng": 79.84
+  },
+  {
+   "key": "namakkal",
+   "name": {
+    "en": "Namakkal",
+    "ta": "நாமக்கல்",
+    "hi": "नामक्कल"
+   },
+   "lat": 11.22,
+   "lng": 78.17
+  },
+  {
+   "key": "nilgiris",
+   "name": {
+    "en": "Nilgiris (Ooty)",
+    "ta": "நீலகிரி",
+    "hi": "नीलगिरि"
+   },
+   "lat": 11.41,
+   "lng": 76.7
+  },
+  {
+   "key": "perambalur",
+   "name": {
+    "en": "Perambalur",
+    "ta": "பெரம்பலூர்",
+    "hi": "पेरम्बलूर"
+   },
+   "lat": 11.23,
+   "lng": 78.88
+  },
+  {
+   "key": "pudukkottai",
+   "name": {
+    "en": "Pudukkottai",
+    "ta": "புதுக்கோட்டை",
+    "hi": "पुदुक्कोट्टै"
+   },
+   "lat": 10.38,
+   "lng": 78.82
+  },
+  {
+   "key": "ramanathapuram",
+   "name": {
+    "en": "Ramanathapuram",
+    "ta": "இராமநாதபுரம்",
+    "hi": "रामनाथपुरम"
+   },
+   "lat": 9.37,
+   "lng": 78.83
+  },
+  {
+   "key": "ranipet",
+   "name": {
+    "en": "Ranipet",
+    "ta": "இராணிப்பேட்டை",
+    "hi": "रानीपेट"
+   },
+   "lat": 12.93,
+   "lng": 79.33
+  },
+  {
+   "key": "salem",
+   "name": {
+    "en": "Salem",
+    "ta": "சேலம்",
+    "hi": "सेलम"
+   },
+   "lat": 11.66,
+   "lng": 78.15
+  },
+  {
+   "key": "sivaganga",
+   "name": {
+    "en": "Sivaganga",
+    "ta": "சிவகங்கை",
+    "hi": "शिवगंगा"
+   },
+   "lat": 9.85,
+   "lng": 78.48
+  },
+  {
+   "key": "tenkasi",
+   "name": {
+    "en": "Tenkasi",
+    "ta": "தென்காசி",
+    "hi": "तेनकासी"
+   },
+   "lat": 8.96,
+   "lng": 77.31
+  },
+  {
+   "key": "thanjavur",
+   "name": {
+    "en": "Thanjavur",
+    "ta": "தஞ்சாவூர்",
+    "hi": "तंजावुर"
+   },
+   "lat": 10.79,
+   "lng": 79.14
+  },
+  {
+   "key": "theni",
+   "name": {
+    "en": "Theni",
+    "ta": "தேனி",
+    "hi": "थेनी"
+   },
+   "lat": 10.01,
+   "lng": 77.48
+  },
+  {
+   "key": "thoothukudi",
+   "name": {
+    "en": "Thoothukudi",
+    "ta": "தூத்துக்குடி",
+    "hi": "थूथुकुडी"
+   },
+   "lat": 8.76,
+   "lng": 78.13
+  },
+  {
+   "key": "tiruchirappalli",
+   "name": {
+    "en": "Tiruchirappalli",
+    "ta": "திருச்சிராப்பள்ளி",
+    "hi": "तिरुचिरापल्ली"
+   },
+   "lat": 10.79,
+   "lng": 78.7
+  },
+  {
+   "key": "tirunelveli",
+   "name": {
+    "en": "Tirunelveli",
+    "ta": "திருநெல்வேலி",
+    "hi": "तिरुनेलवेली"
+   },
+   "lat": 8.71,
+   "lng": 77.76
+  },
+  {
+   "key": "tirupathur",
+   "name": {
+    "en": "Tirupathur",
+    "ta": "திருப்பத்தூர்",
+    "hi": "तिरुपत्तूर"
+   },
+   "lat": 12.5,
+   "lng": 78.57
+  },
+  {
+   "key": "tiruppur",
+   "name": {
+    "en": "Tiruppur",
+    "ta": "திருப்பூர்",
+    "hi": "तिरुप्पूर"
+   },
+   "lat": 11.11,
+   "lng": 77.34
+  },
+  {
+   "key": "tiruvallur",
+   "name": {
+    "en": "Tiruvallur",
+    "ta": "திருவள்ளூர்",
+    "hi": "तिरुवल्लूर"
+   },
+   "lat": 13.14,
+   "lng": 79.91
+  },
+  {
+   "key": "tiruvannamalai",
+   "name": {
+    "en": "Tiruvannamalai",
+    "ta": "திருவண்ணாமலை",
+    "hi": "तिरुवन्नामलै"
+   },
+   "lat": 12.23,
+   "lng": 79.07
+  },
+  {
+   "key": "tiruvarur",
+   "name": {
+    "en": "Tiruvarur",
+    "ta": "திருவாரூர்",
+    "hi": "तिरुवारूर"
+   },
+   "lat": 10.77,
+   "lng": 79.64
+  },
+  {
+   "key": "vellore",
+   "name": {
+    "en": "Vellore",
+    "ta": "வேலூர்",
+    "hi": "वेल्लोर"
+   },
+   "lat": 12.92,
+   "lng": 79.13
+  },
+  {
+   "key": "viluppuram",
+   "name": {
+    "en": "Viluppuram",
+    "ta": "விழுப்புரம்",
+    "hi": "विलुप्पुरम"
+   },
+   "lat": 11.94,
+   "lng": 79.49
+  },
+  {
+   "key": "virudhunagar",
+   "name": {
+    "en": "Virudhunagar (Rajapalayam)",
+    "ta": "விருதுநகர்",
+    "hi": "विरुधुनगर"
+   },
+   "lat": 9.58,
+   "lng": 77.96
+  }
+ ],
+ "attractions": [
+  {
+   "id": "ariyalur-a1",
+   "district": "ariyalur",
+   "type": "attraction",
+   "icon": "🛕",
+   "name": "Gangaikonda Cholapuram Temple",
+   "lat": 11.2059,
+   "lng": 79.447,
+   "rating": 4.7,
+   "timings": "6:00 AM – 12:00 PM, 4:00 – 8:00 PM",
+   "entry": 0,
+   "bestTime": "Mornings; great during the annual festival",
+   "summary": "A UNESCO World Heritage Chola temple built by Rajendra Chola I.",
+   "history": "Built around 1035 CE by Rajendra Chola I to mark his victorious campaign to the Ganges, this Brihadisvara temple is part of the UNESCO 'Great Living Chola Temples'. Its huge Shiva lingam and bronze sculptures are masterpieces of Chola art."
+  },
+  {
+   "id": "ariyalur-a2",
+   "district": "ariyalur",
+   "type": "attraction",
+   "icon": "🦆",
+   "name": "Karaivetti Bird Sanctuary",
+   "lat": 11.054,
+   "lng": 79.284,
+   "rating": 4.2,
+   "timings": "6:00 AM – 6:00 PM",
+   "entry": 25,
+   "bestTime": "November to February for migratory birds",
+   "summary": "A wetland that hosts thousands of migratory birds in winter.",
+   "history": "One of Tamil Nadu's largest inland tanks, Karaivetti attracts painted storks, pelicans and flamingos during the migratory season, making it a favourite of birdwatchers."
+  },
+  {
+   "id": "chengalpattu-a1",
+   "district": "chengalpattu",
+   "type": "attraction",
+   "icon": "🏛️",
+   "name": "Mahabalipuram Shore Temple",
+   "lat": 12.6167,
+   "lng": 80.1994,
+   "rating": 4.7,
+   "timings": "6:00 AM – 6:00 PM",
+   "entry": 40,
+   "bestTime": "Early morning or evening by the sea",
+   "summary": "A UNESCO group of 7th–8th century Pallava rock-cut monuments by the sea.",
+   "history": "Built by the Pallava kings, the Shore Temple, Pancha Rathas and the giant 'Descent of the Ganges' relief make Mamallapuram a UNESCO World Heritage Site and a landmark of South Indian rock architecture."
+  },
+  {
+   "id": "chengalpattu-a2",
+   "district": "chengalpattu",
+   "type": "attraction",
+   "icon": "🐊",
+   "name": "Crocodile Bank",
+   "lat": 12.612,
+   "lng": 80.251,
+   "rating": 4.4,
+   "timings": "8:30 AM – 5:30 PM",
+   "entry": 60,
+   "bestTime": "Any time; feeding shows in the afternoon",
+   "summary": "A reptile park with thousands of crocodiles, snakes and turtles.",
+   "history": "The Madras Crocodile Bank, founded by Romulus Whitaker in 1976, breeds and conserves crocodilians and other reptiles, and is a major centre for snake-venom research and education."
+  },
+  {
+   "id": "chengalpattu-a3",
+   "district": "chengalpattu",
+   "type": "attraction",
+   "icon": "🦩",
+   "name": "Vedanthangal Bird Sanctuary",
+   "lat": 12.545,
+   "lng": 79.858,
+   "rating": 4.3,
+   "timings": "6:00 AM – 6:00 PM",
+   "entry": 25,
+   "bestTime": "November to March",
+   "summary": "One of India's oldest bird sanctuaries, busy with nesting waterbirds.",
+   "history": "Protected since colonial times, Vedanthangal's shallow lake draws tens of thousands of cormorants, storks, egrets and pelicans that nest here each winter."
+  },
+  {
+   "id": "chennai-a1",
+   "district": "chennai",
+   "type": "attraction",
+   "icon": "🏖️",
+   "name": "Marina Beach",
+   "lat": 13.05,
+   "lng": 80.2824,
+   "rating": 4.4,
+   "timings": "Open all day",
+   "entry": 0,
+   "bestTime": "Early morning or evening",
+   "summary": "One of the longest urban beaches in the world.",
+   "history": "Stretching about 6 km along the Bay of Bengal, Marina Beach is Chennai's best-loved promenade, lined with statues, the lighthouse and memorials of Tamil leaders."
+  },
+  {
+   "id": "chennai-a2",
+   "district": "chennai",
+   "type": "attraction",
+   "icon": "🛕",
+   "name": "Kapaleeshwarar Temple",
+   "lat": 13.0337,
+   "lng": 80.2699,
+   "rating": 4.7,
+   "timings": "5:00 AM – 12:00 PM, 4:00 – 9:00 PM",
+   "entry": 0,
+   "bestTime": "Mornings; grand during Panguni festival",
+   "summary": "A colourful Dravidian Shiva temple in Mylapore with a towering gopuram.",
+   "history": "Dedicated to Shiva as Kapaleeshwarar, this Mylapore temple is famous for its tall painted gopuram and the Arupathimoovar festival, when the 63 Nayanar saints are taken in procession."
+  },
+  {
+   "id": "chennai-a3",
+   "district": "chennai",
+   "type": "attraction",
+   "icon": "🏰",
+   "name": "Fort St. George",
+   "lat": 13.0797,
+   "lng": 80.287,
+   "rating": 4.3,
+   "timings": "9:00 AM – 5:00 PM (museum)",
+   "entry": 15,
+   "bestTime": "Morning; closed some public holidays",
+   "summary": "The first English fortress in India, now housing a museum and the state assembly.",
+   "history": "Completed in 1644, Fort St. George was the East India Company's first stronghold and the seed of modern Chennai. Its museum holds colonial-era arms, coins and paintings."
+  },
+  {
+   "id": "coimbatore-a1",
+   "district": "coimbatore",
+   "type": "attraction",
+   "icon": "🧘",
+   "name": "Adiyogi Shiva Statue (Isha Yoga)",
+   "lat": 10.975,
+   "lng": 76.738,
+   "rating": 4.7,
+   "timings": "6:00 AM – 8:00 PM",
+   "entry": 0,
+   "bestTime": "Evening for the light show; MahaShivratri",
+   "summary": "A 112-foot bust of Shiva at the Isha Yoga Center, a Guinness record holder.",
+   "history": "Unveiled in 2017, the 112-foot Adiyogi statue represents Shiva as the 'first yogi'. The Isha Yoga Center at the foot of the Velliangiri hills draws visitors for meditation and the Dhyanalinga temple."
+  },
+  {
+   "id": "coimbatore-a2",
+   "district": "coimbatore",
+   "type": "attraction",
+   "icon": "🛕",
+   "name": "Marudhamalai Temple",
+   "lat": 11.054,
+   "lng": 76.877,
+   "rating": 4.6,
+   "timings": "5:30 AM – 8:30 PM",
+   "entry": 0,
+   "bestTime": "Early morning; Thai Poosam",
+   "summary": "A hilltop Murugan temple on the western edge of Coimbatore.",
+   "history": "Perched on a hill about 15 km from the city, this 12th-century Murugan temple is reached by steps or road and offers sweeping views along with its herbal-spring 'Pambatti Siddhar' cave."
+  },
+  {
+   "id": "coimbatore-a3",
+   "district": "coimbatore",
+   "type": "attraction",
+   "icon": "🎡",
+   "name": "VOC Park & Zoo",
+   "lat": 11.002,
+   "lng": 76.972,
+   "rating": 4.1,
+   "timings": "9:00 AM – 8:00 PM",
+   "entry": 20,
+   "bestTime": "Evenings, good for families",
+   "summary": "A city park with a small zoo, aquarium and toy train.",
+   "history": "Named after freedom fighter V.O. Chidambaram Pillai, this central park is a popular family spot with its mini-zoo, aquarium and a much-loved toy train."
+  },
+  {
+   "id": "cuddalore-a1",
+   "district": "cuddalore",
+   "type": "attraction",
+   "icon": "🛶",
+   "name": "Pichavaram Mangrove Forest",
+   "lat": 11.427,
+   "lng": 79.79,
+   "rating": 4.5,
+   "timings": "8:00 AM – 5:00 PM",
+   "entry": 0,
+   "bestTime": "Cooler months; go for a boat ride",
+   "summary": "One of the world's largest mangrove forests, explored by boat.",
+   "history": "The Pichavaram mangroves cover backwaters threaded with hundreds of channels. Rowing boats take visitors through green tunnels of mangrove, a haven for birds and a natural coastal barrier."
+  },
+  {
+   "id": "cuddalore-a2",
+   "district": "cuddalore",
+   "type": "attraction",
+   "icon": "🏖️",
+   "name": "Silver Beach",
+   "lat": 11.72,
+   "lng": 79.777,
+   "rating": 4.2,
+   "timings": "Open all day",
+   "entry": 0,
+   "bestTime": "Sunrise and evening",
+   "summary": "A long, quiet beach on the Bay of Bengal near Cuddalore.",
+   "history": "One of the longest beaches along the Coromandel Coast, Silver Beach is a calm local spot for sunrise walks and fishing-boat views."
+  },
+  {
+   "id": "dharmapuri-a1",
+   "district": "dharmapuri",
+   "type": "attraction",
+   "icon": "💦",
+   "name": "Hogenakkal Falls",
+   "lat": 12.113,
+   "lng": 77.773,
+   "rating": 4.4,
+   "timings": "8:00 AM – 5:00 PM",
+   "entry": 0,
+   "bestTime": "After the monsoon (Jul–Oct), strong flow",
+   "summary": "The 'Niagara of India' on the Kaveri, famous for coracle rides.",
+   "history": "Where the Kaveri river drops through carbonatite rocks, Hogenakkal creates a spray of waterfalls. Visitors take round coracle boats and enjoy oil-massage baths, and the site is known for its fresh river fish."
+  },
+  {
+   "id": "dharmapuri-a2",
+   "district": "dharmapuri",
+   "type": "attraction",
+   "icon": "🛕",
+   "name": "Theerthamalai Temple",
+   "lat": 12.023,
+   "lng": 78.305,
+   "rating": 4.3,
+   "timings": "6:00 AM – 8:00 PM",
+   "entry": 0,
+   "bestTime": "Mahashivratri; morning climb",
+   "summary": "A hill Shiva temple linked to the Ramayana.",
+   "history": "Legend says Rama worshipped here and drew a spring ('theertham') from the hill with his arrow, giving the temple its name. Pilgrims climb the steps for the shrine and the view."
+  },
+  {
+   "id": "dindigul-a1",
+   "district": "dindigul",
+   "type": "attraction",
+   "icon": "⛰️",
+   "name": "Kodaikanal Hill Station",
+   "lat": 10.2381,
+   "lng": 77.4892,
+   "rating": 4.7,
+   "timings": "Open all day",
+   "entry": 0,
+   "bestTime": "April–June and September–October",
+   "summary": "The 'Princess of Hill Stations', with a star-shaped lake and misty views.",
+   "history": "At about 2,100 m in the Palani Hills, Kodaikanal is famous for its man-made lake, Coaker's Walk, Bryant Park and pillar rocks. Its cool climate and pine forests make it a favourite retreat."
+  },
+  {
+   "id": "dindigul-a2",
+   "district": "dindigul",
+   "type": "attraction",
+   "icon": "🏰",
+   "name": "Dindigul Rock Fort",
+   "lat": 10.36,
+   "lng": 77.97,
+   "rating": 4.3,
+   "timings": "9:00 AM – 5:30 PM",
+   "entry": 15,
+   "bestTime": "Morning, before the heat",
+   "summary": "A hill fort with commanding views over Dindigul town.",
+   "history": "Built by the Madurai Nayaks in the 17th century and later held by Tipu Sultan, the Dindigul (Abirami) rock fort rewards a short climb with wide views of the plains famous for their locks and biryani."
+  },
+  {
+   "id": "erode-a1",
+   "district": "erode",
+   "type": "attraction",
+   "icon": "🛕",
+   "name": "Bhavani Sangameshwarar Temple",
+   "lat": 11.445,
+   "lng": 77.683,
+   "rating": 4.5,
+   "timings": "6:00 AM – 8:00 PM",
+   "entry": 0,
+   "bestTime": "Aadi Perukku; river festivals",
+   "summary": "A temple at the meeting point of the Kaveri and Bhavani rivers.",
+   "history": "Known as 'Thriveni Sangamam of the South', the temple sits where the Kaveri, Bhavani and the mythical Amudha rivers meet — a sacred bathing spot, especially during Aadi Perukku."
+  },
+  {
+   "id": "erode-a2",
+   "district": "erode",
+   "type": "attraction",
+   "icon": "🛕",
+   "name": "Bannari Amman Temple",
+   "lat": 11.554,
+   "lng": 77.672,
+   "rating": 4.6,
+   "timings": "6:00 AM – 8:30 PM",
+   "entry": 0,
+   "bestTime": "Navratri; Aadi festival",
+   "summary": "A famous Amman temple at the foot of the Sathyamangalam hills.",
+   "history": "The Bannari Mariamman temple draws large crowds during its fire-walking festival and Navratri, set against the forested Sathyamangalam tiger-reserve hills."
+  },
+  {
+   "id": "kallakurichi-a1",
+   "district": "kallakurichi",
+   "type": "attraction",
+   "icon": "💧",
+   "name": "Megam Falls",
+   "lat": 11.982,
+   "lng": 78.725,
+   "rating": 4.1,
+   "timings": "8:00 AM – 5:00 PM",
+   "entry": 0,
+   "bestTime": "After the monsoon",
+   "summary": "A seasonal waterfall in the Kalvarayan Hills.",
+   "history": "Tucked in the Kalvarayan Hills, Megam Falls is a scenic monsoon-fed cascade popular with local trekkers and picnic groups."
+  },
+  {
+   "id": "kallakurichi-a2",
+   "district": "kallakurichi",
+   "type": "attraction",
+   "icon": "🌊",
+   "name": "Gomukhi Dam",
+   "lat": 11.872,
+   "lng": 78.91,
+   "rating": 4.0,
+   "timings": "9:00 AM – 6:00 PM",
+   "entry": 0,
+   "bestTime": "Post-monsoon when full",
+   "summary": "A dam and garden at the edge of the Kalvarayan Hills.",
+   "history": "The Gomukhi Nadhi dam irrigates the surrounding farmland and, with its park and hill backdrop, is a quiet weekend spot."
+  },
+  {
+   "id": "kancheepuram-a1",
+   "district": "kancheepuram",
+   "type": "attraction",
+   "icon": "🛕",
+   "name": "Kailasanathar Temple",
+   "lat": 12.8437,
+   "lng": 79.6789,
+   "rating": 4.7,
+   "timings": "6:00 AM – 12:00 PM, 4:00 – 8:00 PM",
+   "entry": 0,
+   "bestTime": "Mornings; cooler light for the carvings",
+   "summary": "The oldest temple in Kanchipuram, a Pallava sandstone masterpiece.",
+   "history": "Built around 700 CE by the Pallava king Rajasimha, Kailasanathar is Kanchipuram's oldest structure, famous for its 58 small shrines and delicate sandstone carvings of Shiva."
+  },
+  {
+   "id": "kancheepuram-a2",
+   "district": "kancheepuram",
+   "type": "attraction",
+   "icon": "🛕",
+   "name": "Ekambareswarar Temple",
+   "lat": 12.847,
+   "lng": 79.7,
+   "rating": 4.6,
+   "timings": "6:00 AM – 12:30 PM, 4:00 – 8:30 PM",
+   "entry": 0,
+   "bestTime": "Panguni Uthiram festival",
+   "summary": "One of the five 'element' temples of Shiva, representing earth.",
+   "history": "Among the largest temples in Tamil Nadu, Ekambareswarar represents the element earth (Prithvi) among the Pancha Bhoota Sthalams and is known for its 3,500-year-old mango tree and towering gopuram."
+  },
+  {
+   "id": "kancheepuram-a3",
+   "district": "kancheepuram",
+   "type": "attraction",
+   "icon": "🛕",
+   "name": "Kamakshi Amman Temple",
+   "lat": 12.841,
+   "lng": 79.701,
+   "rating": 4.7,
+   "timings": "5:30 AM – 12:00 PM, 4:00 – 9:00 PM",
+   "entry": 0,
+   "bestTime": "Fridays and Navratri",
+   "summary": "A major Shakti temple dedicated to the goddess Kamakshi.",
+   "history": "One of the most important goddess temples in India, associated with Adi Shankara, Kamakshi Amman is the spiritual heart of the temple-city of Kanchipuram, also famed for its silk sarees."
+  },
+  {
+   "id": "kanyakumari-a1",
+   "district": "kanyakumari",
+   "type": "attraction",
+   "icon": "🪨",
+   "name": "Vivekananda Rock Memorial",
+   "lat": 8.0783,
+   "lng": 77.5533,
+   "rating": 4.7,
+   "timings": "8:00 AM – 4:00 PM (ferry)",
+   "entry": 50,
+   "bestTime": "Sunrise/sunset; go by ferry",
+   "summary": "A memorial on a rock islet where Swami Vivekananda meditated.",
+   "history": "Built in 1970 on the rock where Vivekananda meditated in 1892, the memorial sits offshore at the meeting of three seas. A ferry carries visitors across to it and the nearby 133-foot Thiruvalluvar statue."
+  },
+  {
+   "id": "kanyakumari-a2",
+   "district": "kanyakumari",
+   "type": "attraction",
+   "icon": "🗿",
+   "name": "Thiruvalluvar Statue",
+   "lat": 8.0785,
+   "lng": 77.556,
+   "rating": 4.6,
+   "timings": "8:00 AM – 4:00 PM (ferry)",
+   "entry": 50,
+   "bestTime": "With the Rock Memorial",
+   "summary": "A 133-foot stone statue of the Tamil poet-saint Thiruvalluvar.",
+   "history": "Completed in 2000, this 133-foot statue honours Thiruvalluvar, author of the Thirukkural; its height marks the 133 chapters of the classic. It stands on an islet beside the Vivekananda Rock."
+  },
+  {
+   "id": "kanyakumari-a3",
+   "district": "kanyakumari",
+   "type": "attraction",
+   "icon": "🌅",
+   "name": "Kanyakumari Sunset Point & Temple",
+   "lat": 8.078,
+   "lng": 77.541,
+   "rating": 4.5,
+   "timings": "Beach open all day",
+   "entry": 0,
+   "bestTime": "Sunrise and sunset over the seas",
+   "summary": "The southern tip of India, where three seas meet.",
+   "history": "At the land's end of India, the Bay of Bengal, Arabian Sea and Indian Ocean meet. The Kumari Amman temple and the famous sunrise and sunset over the water draw visitors year-round."
+  },
+  {
+   "id": "karur-a1",
+   "district": "karur",
+   "type": "attraction",
+   "icon": "🌊",
+   "name": "Amaravathi Dam",
+   "lat": 10.42,
+   "lng": 77.58,
+   "rating": 4.2,
+   "timings": "9:00 AM – 6:00 PM",
+   "entry": 0,
+   "bestTime": "Post-monsoon; crocodile farm nearby",
+   "summary": "A dam and reservoir with a crocodile farm at the Ghats' edge.",
+   "history": "Built across the Amaravathi river near Udumalpet, the dam supplies water to Karur and Tiruppur and is home to a crocodile breeding farm for the endangered mugger crocodile."
+  },
+  {
+   "id": "karur-a2",
+   "district": "karur",
+   "type": "attraction",
+   "icon": "🛕",
+   "name": "Kalyana Pasupatheeswarar Temple",
+   "lat": 10.904,
+   "lng": 78.09,
+   "rating": 4.4,
+   "timings": "6:00 AM – 8:00 PM",
+   "entry": 0,
+   "bestTime": "Mornings",
+   "summary": "An ancient Shiva temple on the banks of the Kaveri at Karur.",
+   "history": "One of the oldest temples in the region, Pasupatheeswarar at Karur is mentioned in Tamil hymns and is known for its fine sculpture and Kaveri-side setting."
+  },
+  {
+   "id": "krishnagiri-a1",
+   "district": "krishnagiri",
+   "type": "attraction",
+   "icon": "🌊",
+   "name": "Krishnagiri Dam (KRP)",
+   "lat": 12.55,
+   "lng": 78.19,
+   "rating": 4.2,
+   "timings": "9:00 AM – 6:00 PM",
+   "entry": 0,
+   "bestTime": "Post-monsoon; evenings",
+   "summary": "A reservoir and park on the Thenpennai river.",
+   "history": "The Krishnagiri Reservoir Project dam, built in the 1950s, irrigates the district's famous mango orchards and offers a garden and boating for visitors."
+  },
+  {
+   "id": "krishnagiri-a2",
+   "district": "krishnagiri",
+   "type": "attraction",
+   "icon": "🏛️",
+   "name": "Rajaji Memorial (Thottakkarai)",
+   "lat": 12.47,
+   "lng": 78.12,
+   "rating": 4.1,
+   "timings": "9:00 AM – 5:00 PM",
+   "entry": 0,
+   "bestTime": "Any time",
+   "summary": "A memorial to C. Rajagopalachari, India's last Governor-General.",
+   "history": "Krishnagiri district is the birthplace region of C. Rajagopalachari ('Rajaji'), independent India's last Governor-General; memorials in the area honour the statesman and writer."
+  },
+  {
+   "id": "madurai-a1",
+   "district": "madurai",
+   "type": "attraction",
+   "icon": "🛕",
+   "name": "Meenakshi Amman Temple",
+   "lat": 9.9195,
+   "lng": 78.1193,
+   "rating": 4.8,
+   "timings": "5:00 AM – 12:30 PM, 4:00 – 9:30 PM",
+   "entry": 0,
+   "bestTime": "Evening aarti; Chithirai festival",
+   "summary": "A vast twin temple with towering, sculpture-covered gopurams.",
+   "history": "The heart of Madurai for over two millennia, the Meenakshi–Sundareswarar temple has 14 gopurams covered in thousands of colourful figures, a Hall of a Thousand Pillars, and the grand Chithirai festival."
+  },
+  {
+   "id": "madurai-a2",
+   "district": "madurai",
+   "type": "attraction",
+   "icon": "🏛️",
+   "name": "Thirumalai Nayakkar Mahal",
+   "lat": 9.9186,
+   "lng": 78.1211,
+   "rating": 4.4,
+   "timings": "9:00 AM – 5:00 PM",
+   "entry": 50,
+   "bestTime": "Morning; evening light-and-sound show",
+   "summary": "A grand 17th-century palace of the Madurai Nayak kings.",
+   "history": "Built in 1636 by King Thirumalai Nayak, this Indo-Saracenic palace is famous for its massive pillars and domed hall, and hosts a nightly sound-and-light show on Tamil history."
+  },
+  {
+   "id": "madurai-a3",
+   "district": "madurai",
+   "type": "attraction",
+   "icon": "🏛️",
+   "name": "Gandhi Memorial Museum",
+   "lat": 9.933,
+   "lng": 78.142,
+   "rating": 4.5,
+   "timings": "10:00 AM – 1:00 PM, 2:00 – 5:45 PM",
+   "entry": 0,
+   "bestTime": "Closed some Fridays",
+   "summary": "A museum in a Nayak palace holding a relic of Mahatma Gandhi.",
+   "history": "Housed in the historic Tamukkam palace, the museum tells the story of India's freedom struggle and displays the blood-stained cloth Gandhi wore when assassinated."
+  },
+  {
+   "id": "mayiladuthurai-a1",
+   "district": "mayiladuthurai",
+   "type": "attraction",
+   "icon": "🏛️",
+   "name": "Poompuhar (Ancient Port)",
+   "lat": 11.143,
+   "lng": 79.856,
+   "rating": 4.1,
+   "timings": "9:00 AM – 6:00 PM",
+   "entry": 20,
+   "bestTime": "Cooler months; by the sea",
+   "summary": "The site of the ancient Chola port city of Kaveripoompattinam.",
+   "history": "Celebrated in the Tamil epic Silappadikaram, Poompuhar was a great Chola-era seaport. A modern art gallery and monuments recall the sunken city where the Kaveri meets the sea."
+  },
+  {
+   "id": "mayiladuthurai-a2",
+   "district": "mayiladuthurai",
+   "type": "attraction",
+   "icon": "🛕",
+   "name": "Vaitheeswaran Koil",
+   "lat": 11.12,
+   "lng": 79.656,
+   "rating": 4.6,
+   "timings": "6:00 AM – 12:00 PM, 4:00 – 8:30 PM",
+   "entry": 0,
+   "bestTime": "Mornings; famous for Naadi astrology",
+   "summary": "A temple to Shiva as the 'divine healer', linked to the planet Mars.",
+   "history": "Devotees pray here to Vaitheeswaran, the healer of diseases, and the temple is one of the Navagraha shrines (for Mars/Angaraka). The town is also a centre of Naadi palm-leaf astrology."
+  },
+  {
+   "id": "nagapattinam-a1",
+   "district": "nagapattinam",
+   "type": "attraction",
+   "icon": "⛪",
+   "name": "Velankanni Basilica",
+   "lat": 10.683,
+   "lng": 79.851,
+   "rating": 4.7,
+   "timings": "5:00 AM – 9:00 PM",
+   "entry": 0,
+   "bestTime": "Sept feast; any time",
+   "summary": "The 'Lourdes of the East', a major Marian pilgrimage church.",
+   "history": "The Basilica of Our Lady of Good Health at Velankanni draws millions of pilgrims of all faiths, especially during its September festival, and is one of the most visited Christian shrines in India."
+  },
+  {
+   "id": "nagapattinam-a2",
+   "district": "nagapattinam",
+   "type": "attraction",
+   "icon": "🕌",
+   "name": "Nagore Dargah",
+   "lat": 10.823,
+   "lng": 79.842,
+   "rating": 4.5,
+   "timings": "5:00 AM – 9:00 PM",
+   "entry": 0,
+   "bestTime": "Kanduri festival",
+   "summary": "A 16th-century Sufi shrine famous for its harmony of faiths.",
+   "history": "The dargah of the Sufi saint Hazrat Syed Shahul Hameed, with its five minarets, is revered by Muslims and Hindus alike and known for the Kanduri festival."
+  },
+  {
+   "id": "nagapattinam-a3",
+   "district": "nagapattinam",
+   "type": "attraction",
+   "icon": "🦩",
+   "name": "Point Calimere (Kodikkarai)",
+   "lat": 10.3,
+   "lng": 79.85,
+   "rating": 4.3,
+   "timings": "6:00 AM – 5:00 PM",
+   "entry": 25,
+   "bestTime": "November to February for flamingos",
+   "summary": "A wildlife sanctuary of tidal flats, famous for flamingos.",
+   "history": "At the tip of a cape into the Palk Strait, Point Calimere's mudflats and forests host huge flocks of flamingos and migratory birds, plus blackbuck and sea turtles."
+  },
+  {
+   "id": "namakkal-a1",
+   "district": "namakkal",
+   "type": "attraction",
+   "icon": "🏰",
+   "name": "Namakkal Fort & Anjaneyar Temple",
+   "lat": 11.22,
+   "lng": 78.167,
+   "rating": 4.4,
+   "timings": "6:00 AM – 8:00 PM",
+   "entry": 0,
+   "bestTime": "Morning; Hanuman Jayanti",
+   "summary": "A rock fort beside an 18-foot open-air Hanuman statue.",
+   "history": "The Namakkal rock rises over the town, topped by an ancient fort. At its base stands a striking 18-foot Anjaneyar (Hanuman) idol in the open air, facing the Narasimha rock-cut temple."
+  },
+  {
+   "id": "namakkal-a2",
+   "district": "namakkal",
+   "type": "attraction",
+   "icon": "⛰️",
+   "name": "Kolli Hills",
+   "lat": 11.25,
+   "lng": 78.333,
+   "rating": 4.5,
+   "timings": "Open all day",
+   "entry": 0,
+   "bestTime": "Post-monsoon; the '70 hairpin bends'",
+   "summary": "A cool hill range of forests, farms and the Agaya Gangai falls.",
+   "history": "Reached by a famous road of 70 hairpin bends, the Kolli Hills are known for the Agaya Gangai waterfall, herbal farms, the Arappaleeswarar temple and their unspoilt, cool green slopes."
+  },
+  {
+   "id": "nilgiris-a1",
+   "district": "nilgiris",
+   "type": "attraction",
+   "icon": "🌳",
+   "name": "Ooty Botanical Gardens & Lake",
+   "lat": 11.41,
+   "lng": 76.705,
+   "rating": 4.6,
+   "timings": "8:00 AM – 6:30 PM",
+   "entry": 30,
+   "bestTime": "April–June; flower show in May",
+   "summary": "The colonial hill station of Ooty, with gardens, a lake and toy train.",
+   "history": "Udhagamandalam (Ooty), the 'Queen of Hill Stations', is famous for its 55-acre Botanical Gardens, boating lake, and the UNESCO Nilgiri Mountain Railway that climbs through tea country."
+  },
+  {
+   "id": "nilgiris-a2",
+   "district": "nilgiris",
+   "type": "attraction",
+   "icon": "🏔️",
+   "name": "Doddabetta Peak",
+   "lat": 11.4,
+   "lng": 76.735,
+   "rating": 4.5,
+   "timings": "9:00 AM – 5:00 PM",
+   "entry": 15,
+   "bestTime": "Clear mornings for the view",
+   "summary": "The highest peak in the Nilgiris, with a telescope viewpoint.",
+   "history": "At 2,637 m, Doddabetta is the highest point in the Nilgiris. On a clear day its viewpoint and telescope house reveal a vast panorama of the surrounding blue hills."
+  },
+  {
+   "id": "nilgiris-a3",
+   "district": "nilgiris",
+   "type": "attraction",
+   "icon": "🍃",
+   "name": "Coonoor & Sim's Park",
+   "lat": 11.354,
+   "lng": 76.796,
+   "rating": 4.4,
+   "timings": "8:30 AM – 6:00 PM",
+   "entry": 30,
+   "bestTime": "Any season; tea estates around",
+   "summary": "A quieter hill town amid tea gardens, with a botanical park.",
+   "history": "Coonoor, on the Nilgiri railway line, is surrounded by tea estates and known for Sim's Park, Dolphin's Nose viewpoint and Lamb's Rock."
+  },
+  {
+   "id": "perambalur-a1",
+   "district": "perambalur",
+   "type": "attraction",
+   "icon": "🏰",
+   "name": "Ranjankudi Fort",
+   "lat": 11.26,
+   "lng": 78.92,
+   "rating": 4.0,
+   "timings": "9:00 AM – 5:00 PM",
+   "entry": 0,
+   "bestTime": "Morning, before the heat",
+   "summary": "A ruined 17th–18th century fort on the Trichy–Chennai road.",
+   "history": "Built by the Nawabs of Arcot, Ranjankudi Fort saw fighting in the Carnatic Wars. Its rock-topped ramparts and old mosque are a quiet stop for history lovers."
+  },
+  {
+   "id": "perambalur-a2",
+   "district": "perambalur",
+   "type": "attraction",
+   "icon": "🛕",
+   "name": "Siddhar Koil (Govindaputhur)",
+   "lat": 11.234,
+   "lng": 78.87,
+   "rating": 4.1,
+   "timings": "6:00 AM – 7:00 PM",
+   "entry": 0,
+   "bestTime": "Mornings",
+   "summary": "A local hill shrine associated with Siddhar traditions.",
+   "history": "A modest but revered temple in the Perambalur area, linked to the Tamil Siddhar saints and popular with local pilgrims."
+  },
+  {
+   "id": "pudukkottai-a1",
+   "district": "pudukkottai",
+   "type": "attraction",
+   "icon": "🖼️",
+   "name": "Sittanavasal Cave",
+   "lat": 10.453,
+   "lng": 78.728,
+   "rating": 4.4,
+   "timings": "9:00 AM – 5:00 PM",
+   "entry": 25,
+   "bestTime": "Morning; go for the frescoes",
+   "summary": "A Jain cave temple with 7th-century Pandya frescoes.",
+   "history": "The Arivar Koil at Sittanavasal is a rock-cut Jain temple famous for its faded but exquisite fresco paintings of lotus ponds and dancers, among the finest surviving early Indian murals."
+  },
+  {
+   "id": "pudukkottai-a2",
+   "district": "pudukkottai",
+   "type": "attraction",
+   "icon": "🏰",
+   "name": "Thirumayam Fort",
+   "lat": 10.247,
+   "lng": 78.755,
+   "rating": 4.3,
+   "timings": "9:00 AM – 5:00 PM",
+   "entry": 25,
+   "bestTime": "Morning climb",
+   "summary": "A large 17th-century fort built by the Sethupathi kings.",
+   "history": "Constructed in 1687 and later held by the Marudhu brothers, Thirumayam Fort spreads over a rocky hill with rock-cut temples and cannon points, now restored by the ASI."
+  },
+  {
+   "id": "ramanathapuram-a1",
+   "district": "ramanathapuram",
+   "type": "attraction",
+   "icon": "🛕",
+   "name": "Rameswaram Ramanathaswamy Temple",
+   "lat": 9.2881,
+   "lng": 79.3174,
+   "rating": 4.8,
+   "timings": "5:00 AM – 1:00 PM, 3:00 – 9:00 PM",
+   "entry": 0,
+   "bestTime": "Early morning; sacred baths",
+   "summary": "A Char Dham temple with the longest temple corridor in India.",
+   "history": "One of the twelve Jyotirlingas and a Char Dham pilgrimage site, Ramanathaswamy is famed for its 22 holy wells and the longest ornate pillared corridor of any temple in India."
+  },
+  {
+   "id": "ramanathapuram-a2",
+   "district": "ramanathapuram",
+   "type": "attraction",
+   "icon": "🌉",
+   "name": "Pamban Bridge",
+   "lat": 9.283,
+   "lng": 79.202,
+   "rating": 4.6,
+   "timings": "Open all day",
+   "entry": 0,
+   "bestTime": "Watch a train cross the sea",
+   "summary": "India's iconic sea bridge linking Rameswaram island to the mainland.",
+   "history": "Opened in 1914, the Pamban railway bridge was India's first sea bridge; its cantilever section once lifted for ships. The new parallel rail and road bridges make the crossing a spectacular sight."
+  },
+  {
+   "id": "ramanathapuram-a3",
+   "district": "ramanathapuram",
+   "type": "attraction",
+   "icon": "🏝️",
+   "name": "Dhanushkodi",
+   "lat": 9.177,
+   "lng": 79.419,
+   "rating": 4.5,
+   "timings": "Daylight hours only",
+   "entry": 0,
+   "bestTime": "Daytime; the road ends at the sea",
+   "summary": "A hauntingly beautiful ghost town at the tip of Rameswaram.",
+   "history": "Destroyed by a cyclone in 1964, Dhanushkodi is a sandbar town where the Bay of Bengal and Indian Ocean meet, its ruins and blue waters reaching almost to Sri Lanka."
+  },
+  {
+   "id": "ranipet-a1",
+   "district": "ranipet",
+   "type": "attraction",
+   "icon": "🛕",
+   "name": "Ratnagiri Murugan Temple",
+   "lat": 12.86,
+   "lng": 79.15,
+   "rating": 4.4,
+   "timings": "6:00 AM – 8:00 PM",
+   "entry": 0,
+   "bestTime": "Thai Poosam; mornings",
+   "summary": "A popular hill Murugan temple near Vellore.",
+   "history": "The Ratnagiri hill temple to Lord Murugan is a well-known local pilgrimage site, reached by steps and busy during Murugan festivals."
+  },
+  {
+   "id": "ranipet-a2",
+   "district": "ranipet",
+   "type": "attraction",
+   "icon": "🛕",
+   "name": "Sholinghur Narasimha Temple",
+   "lat": 13.117,
+   "lng": 79.42,
+   "rating": 4.5,
+   "timings": "6:00 AM – 8:00 PM",
+   "entry": 0,
+   "bestTime": "Mornings; hill climb",
+   "summary": "A twin-hill temple to Narasimha and Hanuman.",
+   "history": "Sholinghur's two hills carry temples to Yoga Narasimha and Yoga Anjaneya; devotees climb over a thousand steps, believing prayers here cure ailments of the mind."
+  },
+  {
+   "id": "salem-a1",
+   "district": "salem",
+   "type": "attraction",
+   "icon": "⛰️",
+   "name": "Yercaud Hill Station",
+   "lat": 11.775,
+   "lng": 78.209,
+   "rating": 4.5,
+   "timings": "Open all day",
+   "entry": 0,
+   "bestTime": "March–June; lake and viewpoints",
+   "summary": "A quiet hill station in the Shevaroy Hills with a lake and coffee estates.",
+   "history": "Yercaud, the 'Jewel of the South', sits in the Shevaroy Hills amid coffee and orange plantations, known for its Emerald Lake, Pagoda Point and cool climate."
+  },
+  {
+   "id": "salem-a2",
+   "district": "salem",
+   "type": "attraction",
+   "icon": "🌊",
+   "name": "Mettur Dam",
+   "lat": 11.79,
+   "lng": 77.8,
+   "rating": 4.3,
+   "timings": "8:00 AM – 6:00 PM",
+   "entry": 0,
+   "bestTime": "Post-monsoon when full; park nearby",
+   "summary": "One of India's largest dams, across the Kaveri river.",
+   "history": "Completed in 1934, the Stanley Reservoir at Mettur is among the oldest and largest dams in India, with a park, garden and hydro-power station beside the Kaveri."
+  },
+  {
+   "id": "salem-a3",
+   "district": "salem",
+   "type": "attraction",
+   "icon": "🛕",
+   "name": "1008 Lingam Temple (Sarva Devalaya)",
+   "lat": 11.66,
+   "lng": 78.14,
+   "rating": 4.4,
+   "timings": "6:00 AM – 8:00 PM",
+   "entry": 0,
+   "bestTime": "Mahashivratri; mornings",
+   "summary": "A temple complex housing 1008 Shiva lingams.",
+   "history": "A modern temple near Salem, remarkable for enshrining 1008 lingams, drawing devotees especially on Shivratri."
+  },
+  {
+   "id": "sivaganga-a1",
+   "district": "sivaganga",
+   "type": "attraction",
+   "icon": "🏛️",
+   "name": "Chettinad Mansions (Kanadukathan)",
+   "lat": 10.18,
+   "lng": 78.777,
+   "rating": 4.6,
+   "timings": "9:00 AM – 6:00 PM",
+   "entry": 30,
+   "bestTime": "Cooler months; heritage walk",
+   "summary": "Grand merchant mansions of the Chettiar community, and their famous cuisine.",
+   "history": "The Chettinad region around Karaikudi and Kanadukathan is famous for palatial mansions built with Burma teak, Italian marble and Athangudi tiles, and for its bold, spicy Chettinad food."
+  },
+  {
+   "id": "sivaganga-a2",
+   "district": "sivaganga",
+   "type": "attraction",
+   "icon": "🛕",
+   "name": "Pillaiyarpatti Karpaga Vinayagar Temple",
+   "lat": 10.183,
+   "lng": 78.723,
+   "rating": 4.6,
+   "timings": "6:00 AM – 8:30 PM",
+   "entry": 0,
+   "bestTime": "Vinayagar Chaturthi",
+   "summary": "An ancient rock-cut Ganesha temple with a huge carved idol.",
+   "history": "The Karpaga Vinayagar of Pillaiyarpatti is a rock-cut Ganesha carved over a thousand years ago, one of the oldest and most revered Ganesha shrines in Tamil Nadu."
+  },
+  {
+   "id": "tenkasi-a1",
+   "district": "tenkasi",
+   "type": "attraction",
+   "icon": "🏞️",
+   "name": "Courtallam (Kutralam) Main Falls",
+   "lat": 8.9333,
+   "lng": 77.2667,
+   "rating": 4.6,
+   "timings": "5:30 AM – 6:00 PM",
+   "entry": 0,
+   "bestTime": "Monsoon season, June–September",
+   "summary": "The 'Spa of South India' — waterfalls said to carry healing herbs.",
+   "history": "Courtallam is famous for a cluster of waterfalls where streams flow over medicinal herbs of the Western Ghats. Lakhs bathe in the Main Falls, Five Falls and Old Falls during the season."
+  },
+  {
+   "id": "tenkasi-a2",
+   "district": "tenkasi",
+   "type": "attraction",
+   "icon": "🛕",
+   "name": "Tenkasi Kasi Viswanathar Temple",
+   "lat": 8.9591,
+   "lng": 77.3152,
+   "rating": 4.7,
+   "timings": "6:00 AM – 12:30 PM, 4:00 – 8:30 PM",
+   "entry": 0,
+   "bestTime": "Aani Thirukalyanam festival",
+   "summary": "The 15th-century temple that gives Tenkasi ('Kasi of the South') its name.",
+   "history": "Built by the Pandya king Parakrama Pandyan, the temple gives Tenkasi its name — 'Then Kasi', the Kasi of the South. Its tall carved gopuram was restored after a lightning fire."
+  },
+  {
+   "id": "tenkasi-a3",
+   "district": "tenkasi",
+   "type": "attraction",
+   "icon": "🛕",
+   "name": "Sankarankovil Temple",
+   "lat": 9.171,
+   "lng": 77.546,
+   "rating": 4.6,
+   "timings": "6:00 AM – 12:00 PM, 4:00 – 8:30 PM",
+   "entry": 0,
+   "bestTime": "Aadi Thapasu festival (Jul–Aug)",
+   "summary": "A temple where Shiva and Vishnu are worshipped in one form.",
+   "history": "Sankarankovil is known for Sankara Narayanar, a combined form of Shiva and Vishnu, and for the sacred anthill mud ('Nagampu') taken during the Aadi Thapasu festival."
+  },
+  {
+   "id": "thanjavur-a1",
+   "district": "thanjavur",
+   "type": "attraction",
+   "icon": "🛕",
+   "name": "Brihadeeswarar Temple (Big Temple)",
+   "lat": 10.7825,
+   "lng": 79.1319,
+   "rating": 4.8,
+   "timings": "6:00 AM – 12:30 PM, 4:00 – 8:30 PM",
+   "entry": 0,
+   "bestTime": "Mornings; UNESCO site",
+   "summary": "The great Chola temple with a 216-foot tower, a UNESCO site.",
+   "history": "Built by Rajaraja Chola I in 1010 CE, the Brihadeeswarar 'Big Temple' is a UNESCO World Heritage masterpiece — its 216-foot vimana, giant Nandi and granite construction are engineering marvels."
+  },
+  {
+   "id": "thanjavur-a2",
+   "district": "thanjavur",
+   "type": "attraction",
+   "icon": "🏛️",
+   "name": "Thanjavur Maratha Palace",
+   "lat": 10.787,
+   "lng": 79.138,
+   "rating": 4.3,
+   "timings": "9:00 AM – 6:00 PM",
+   "entry": 30,
+   "bestTime": "Morning; art gallery and library",
+   "summary": "A palace complex with a bronze gallery and the Saraswathi Mahal Library.",
+   "history": "The Nayak-and-Maratha palace houses the Thanjavur Art Gallery of Chola bronzes and the Saraswathi Mahal, one of the oldest libraries in Asia with rare palm-leaf manuscripts."
+  },
+  {
+   "id": "theni-a1",
+   "district": "theni",
+   "type": "attraction",
+   "icon": "🍃",
+   "name": "Kolukkumalai Tea Estate",
+   "lat": 9.66,
+   "lng": 77.23,
+   "rating": 4.6,
+   "timings": "6:00 AM – 4:00 PM",
+   "entry": 0,
+   "bestTime": "Sunrise; jeep ride up",
+   "summary": "The world's highest organic tea estate, famed for its sunrise.",
+   "history": "Reached by a rugged jeep track, Kolukkumalai is said to be the highest tea estate in the world, prized for its dawn views over a sea of clouds and its old-style tea factory."
+  },
+  {
+   "id": "theni-a2",
+   "district": "theni",
+   "type": "attraction",
+   "icon": "💧",
+   "name": "Suruli Falls",
+   "lat": 9.72,
+   "lng": 77.42,
+   "rating": 4.3,
+   "timings": "8:00 AM – 5:00 PM",
+   "entry": 0,
+   "bestTime": "After the monsoon",
+   "summary": "A two-tier waterfall near Meghamalai, mentioned in old Tamil poetry.",
+   "history": "Suruli Falls drops in two stages amid the hills near Meghamalai, a popular bathing and picnic spot celebrated in classical Tamil literature."
+  },
+  {
+   "id": "theni-a3",
+   "district": "theni",
+   "type": "attraction",
+   "icon": "🌊",
+   "name": "Vaigai Dam",
+   "lat": 10.05,
+   "lng": 77.57,
+   "rating": 4.2,
+   "timings": "8:00 AM – 6:00 PM",
+   "entry": 0,
+   "bestTime": "Evenings; garden and light show",
+   "summary": "A dam and garden across the Vaigai river.",
+   "history": "Built in the 1950s, the Vaigai Dam irrigates Madurai and Theni districts and offers a landscaped garden and, on some evenings, a musical fountain."
+  },
+  {
+   "id": "thoothukudi-a1",
+   "district": "thoothukudi",
+   "type": "attraction",
+   "icon": "🛕",
+   "name": "Tiruchendur Murugan Temple",
+   "lat": 8.4959,
+   "lng": 78.1253,
+   "rating": 4.8,
+   "timings": "5:00 AM – 9:00 PM",
+   "entry": 0,
+   "bestTime": "Early morning; Skanda Sashti",
+   "summary": "One of the six abodes of Murugan, the only one on the seashore.",
+   "history": "Tiruchendur is the second of the Arupadai Veedu of Lord Murugan. Legend says Murugan defeated the demon Surapadman here, re-enacted each year at Soorasamharam during Skanda Sashti."
+  },
+  {
+   "id": "thoothukudi-a2",
+   "district": "thoothukudi",
+   "type": "attraction",
+   "icon": "⛪",
+   "name": "Our Lady of Snows Basilica",
+   "lat": 8.8003,
+   "lng": 78.1581,
+   "rating": 4.7,
+   "timings": "6:00 AM – 8:00 PM",
+   "entry": 0,
+   "bestTime": "Early morning; feast on 5 August",
+   "summary": "A famous church first built by the Portuguese in 1582.",
+   "history": "The shrine of Our Lady of Snows dates to 1582, built for the pearl-fishing Paravar community. Raised to a Minor Basilica in 1982, it is famous for its Golden Car procession."
+  },
+  {
+   "id": "thoothukudi-a3",
+   "district": "thoothukudi",
+   "type": "attraction",
+   "icon": "🌊",
+   "name": "Manapad Beach & Holy Cross Church",
+   "lat": 8.3765,
+   "lng": 78.0625,
+   "rating": 4.5,
+   "timings": "Open all day (church 6 AM–7 PM)",
+   "entry": 0,
+   "bestTime": "Evening; surfing May–September",
+   "summary": "A coastal village with a 16th-century church and a surfing scene.",
+   "history": "The Holy Cross Church at Manapad (1581) is linked to St. Francis Xavier, and the village's headland makes some of the best surfing waves on India's east coast."
+  },
+  {
+   "id": "thoothukudi-a4",
+   "district": "thoothukudi",
+   "type": "attraction",
+   "icon": "🏰",
+   "name": "Kattabomman Memorial Fort",
+   "lat": 8.8765,
+   "lng": 78.005,
+   "rating": 4.4,
+   "timings": "9:00 AM – 5:00 PM",
+   "entry": 10,
+   "bestTime": "Morning, before the heat",
+   "summary": "A memorial to Veerapandiya Kattabomman, who fought the British.",
+   "history": "Veerapandiya Kattabomman, the Palayakarar of Panchalankurichi, refused British taxes and was hanged in 1799. Tamil Nadu rebuilt the fort as a memorial in 1974, with murals of his story."
+  },
+  {
+   "id": "tiruchirappalli-a1",
+   "district": "tiruchirappalli",
+   "type": "attraction",
+   "icon": "🛕",
+   "name": "Rockfort Ucchi Pillayar Temple",
+   "lat": 10.828,
+   "lng": 78.696,
+   "rating": 4.6,
+   "timings": "6:00 AM – 8:00 PM",
+   "entry": 5,
+   "bestTime": "Sunset from the top",
+   "summary": "A hilltop Ganesha temple reached by rock-cut steps above Trichy.",
+   "history": "The Rockfort rises abruptly above Trichy; a climb of 400-odd steps past Pallava rock-cut caves leads to the Ucchi Pillayar (Ganesha) temple and a sweeping view of the city and the Kaveri."
+  },
+  {
+   "id": "tiruchirappalli-a2",
+   "district": "tiruchirappalli",
+   "type": "attraction",
+   "icon": "🛕",
+   "name": "Srirangam Ranganathaswamy Temple",
+   "lat": 10.8624,
+   "lng": 78.689,
+   "rating": 4.8,
+   "timings": "6:00 AM – 1:00 PM, 3:00 – 9:00 PM",
+   "entry": 0,
+   "bestTime": "Vaikunta Ekadasi; mornings",
+   "summary": "The largest functioning Hindu temple complex in the world.",
+   "history": "Sri Ranganathaswamy at Srirangam, dedicated to Vishnu, spreads over 156 acres within seven concentric walls and 21 gopurams — the foremost of the 108 Divya Desams and the world's largest working temple."
+  },
+  {
+   "id": "tiruchirappalli-a3",
+   "district": "tiruchirappalli",
+   "type": "attraction",
+   "icon": "🌊",
+   "name": "Kallanai (Grand Anicut)",
+   "lat": 10.83,
+   "lng": 78.817,
+   "rating": 4.3,
+   "timings": "Open all day",
+   "entry": 0,
+   "bestTime": "Post-monsoon flow",
+   "summary": "A 2nd-century Chola dam, one of the oldest still in use.",
+   "history": "Built by Karikala Chola around the 2nd century CE across the Kaveri, the Grand Anicut is one of the oldest water-diversion structures in the world still in use, irrigating the delta."
+  },
+  {
+   "id": "tirunelveli-a1",
+   "district": "tirunelveli",
+   "type": "attraction",
+   "icon": "🛕",
+   "name": "Nellaiappar Temple",
+   "lat": 8.7286,
+   "lng": 77.6835,
+   "rating": 4.7,
+   "timings": "6:00 AM – 12:30 PM, 4:00 – 8:30 PM",
+   "entry": 0,
+   "bestTime": "Aani Thai Utsavam; evenings",
+   "summary": "A vast twin temple famous for its musical stone pillars.",
+   "history": "The Nellaiappar–Kanthimathi temple is one of the largest in Tamil Nadu, renowned for its musical pillars carved from single stones and its ornate mandapams and temple tank."
+  },
+  {
+   "id": "tirunelveli-a2",
+   "district": "tirunelveli",
+   "type": "attraction",
+   "icon": "💧",
+   "name": "Manimuthar Falls & Dam",
+   "lat": 8.666,
+   "lng": 77.362,
+   "rating": 4.4,
+   "timings": "8:00 AM – 5:00 PM",
+   "entry": 0,
+   "bestTime": "After the monsoon; Oct–Jan",
+   "summary": "A waterfall and reservoir at the edge of the Western Ghats.",
+   "history": "Manimuthar Falls flows down the Ghats near the Manimuthar dam, with gardens and hill views, a popular base close to the Kalakkad–Mundanthurai Tiger Reserve."
+  },
+  {
+   "id": "tirunelveli-a3",
+   "district": "tirunelveli",
+   "type": "attraction",
+   "icon": "🌊",
+   "name": "Papanasam & Agasthiyar Falls",
+   "lat": 8.701,
+   "lng": 77.36,
+   "rating": 4.5,
+   "timings": "6:00 AM – 5:00 PM",
+   "entry": 0,
+   "bestTime": "October–February",
+   "summary": "A holy waterfall and Shiva temple on the Thamirabarani river.",
+   "history": "Papanasam ('destruction of sins') sits where the Thamirabarani enters the plains; pilgrims bathe at Agasthiyar Falls and worship at the Papanasanathar temple, gateway to KMTR."
+  },
+  {
+   "id": "tirupathur-a1",
+   "district": "tirupathur",
+   "type": "attraction",
+   "icon": "⛰️",
+   "name": "Yelagiri Hills",
+   "lat": 12.58,
+   "lng": 78.64,
+   "rating": 4.4,
+   "timings": "Open all day",
+   "entry": 0,
+   "bestTime": "March–June; boating and trekking",
+   "summary": "A small, peaceful hill station with a lake and orchards.",
+   "history": "Yelagiri, a cluster of villages atop the hills, is known for its Punganur lake, Swamimalai trek, orchards and a laid-back climate that draws weekenders from the plains."
+  },
+  {
+   "id": "tirupathur-a2",
+   "district": "tirupathur",
+   "type": "attraction",
+   "icon": "🔭",
+   "name": "Vainu Bappu Observatory (Kavalur)",
+   "lat": 12.576,
+   "lng": 78.825,
+   "rating": 4.3,
+   "timings": "By prior permission",
+   "entry": 0,
+   "bestTime": "Evenings; booking required",
+   "summary": "One of India's major optical observatories, in the forested hills.",
+   "history": "Run by the Indian Institute of Astrophysics, the Kavalur observatory houses some of Asia's largest telescopes and has discovered rings around Uranus and several minor planets."
+  },
+  {
+   "id": "tiruppur-a1",
+   "district": "tiruppur",
+   "type": "attraction",
+   "icon": "⛰️",
+   "name": "Thirumoorthy Hills & Dam",
+   "lat": 10.55,
+   "lng": 77.3,
+   "rating": 4.3,
+   "timings": "8:00 AM – 5:00 PM",
+   "entry": 0,
+   "bestTime": "Post-monsoon; small waterfall",
+   "summary": "A hill dam with a temple, waterfall and wildlife-rich forest.",
+   "history": "At the foot of the Thirumoorthy Hills, the dam and its reservoir sit beside a temple and a seasonal waterfall, backed by forest that is part of the Anamalai landscape."
+  },
+  {
+   "id": "tiruppur-a2",
+   "district": "tiruppur",
+   "type": "attraction",
+   "icon": "🛕",
+   "name": "Avinashi Lingeswarar Temple",
+   "lat": 11.193,
+   "lng": 77.268,
+   "rating": 4.5,
+   "timings": "6:00 AM – 8:00 PM",
+   "entry": 0,
+   "bestTime": "Mornings; car festival",
+   "summary": "An ancient Shiva temple, the 'Kashi of the South-west'.",
+   "history": "The Avinashiappar temple is celebrated in Tamil hymns for the legend of a child saved from a crocodile, and is known for its large temple car and fine gopuram."
+  },
+  {
+   "id": "tiruvallur-a1",
+   "district": "tiruvallur",
+   "type": "attraction",
+   "icon": "🦩",
+   "name": "Pulicat Lake & Bird Sanctuary",
+   "lat": 13.42,
+   "lng": 80.32,
+   "rating": 4.3,
+   "timings": "6:00 AM – 6:00 PM",
+   "entry": 25,
+   "bestTime": "November to February for flamingos",
+   "summary": "India's second-largest lagoon, famous for flamingos.",
+   "history": "Straddling the Tamil Nadu–Andhra border, the shallow, brackish Pulicat lagoon hosts thousands of greater flamingos and migratory waterbirds each winter, and shelters the historic Dutch settlement of Pulicat."
+  },
+  {
+   "id": "tiruvallur-a2",
+   "district": "tiruvallur",
+   "type": "attraction",
+   "icon": "🛕",
+   "name": "Veeraraghava Swamy Temple",
+   "lat": 13.144,
+   "lng": 79.908,
+   "rating": 4.5,
+   "timings": "6:00 AM – 8:00 PM",
+   "entry": 0,
+   "bestTime": "Mornings; Divya Desam",
+   "summary": "A revered Vishnu temple at Thiruvallur, one of the 108 Divya Desams.",
+   "history": "The Veeraraghava Perumal temple at Thiruvallur is one of the 108 Divya Desams, known for its healing tradition and the reclining form of Vishnu."
+  },
+  {
+   "id": "tiruvannamalai-a1",
+   "district": "tiruvannamalai",
+   "type": "attraction",
+   "icon": "🛕",
+   "name": "Annamalaiyar Temple",
+   "lat": 12.2317,
+   "lng": 79.0672,
+   "rating": 4.8,
+   "timings": "5:30 AM – 12:30 PM, 3:30 – 9:00 PM",
+   "entry": 0,
+   "bestTime": "Karthigai Deepam; full-moon Girivalam",
+   "summary": "One of the five 'element' temples of Shiva, representing fire.",
+   "history": "At the foot of the sacred Annamalai hill, this vast temple represents the element fire (Agni) among the Pancha Bhoota Sthalams. The Karthigai Deepam beacon on the hilltop and the full-moon Girivalam walk draw huge crowds."
+  },
+  {
+   "id": "tiruvannamalai-a2",
+   "district": "tiruvannamalai",
+   "type": "attraction",
+   "icon": "🧘",
+   "name": "Sri Ramana Ashram",
+   "lat": 12.232,
+   "lng": 79.071,
+   "rating": 4.7,
+   "timings": "5:00 AM – 9:00 PM",
+   "entry": 0,
+   "bestTime": "Mornings; quiet meditation",
+   "summary": "The ashram of the sage Ramana Maharshi at the foot of Arunachala.",
+   "history": "Founded around the sage Ramana Maharshi, the ashram is a place of silent meditation at the base of Arunachala hill, drawing seekers from around the world."
+  },
+  {
+   "id": "tiruvannamalai-a3",
+   "district": "tiruvannamalai",
+   "type": "attraction",
+   "icon": "🌊",
+   "name": "Sathanur Dam",
+   "lat": 12.17,
+   "lng": 78.87,
+   "rating": 4.2,
+   "timings": "9:00 AM – 6:00 PM",
+   "entry": 20,
+   "bestTime": "Post-monsoon; garden and crocodile park",
+   "summary": "A dam across the Thenpennai with a park and crocodile farm.",
+   "history": "The Sathanur dam and its rose garden, aquarium and crocodile farm make a popular family outing amid the Chennakesava hills."
+  },
+  {
+   "id": "tiruvarur-a1",
+   "district": "tiruvarur",
+   "type": "attraction",
+   "icon": "🛕",
+   "name": "Thyagaraja Temple",
+   "lat": 10.773,
+   "lng": 79.636,
+   "rating": 4.6,
+   "timings": "6:00 AM – 12:00 PM, 4:00 – 8:30 PM",
+   "entry": 0,
+   "bestTime": "Chariot festival (Aazhi Ther)",
+   "summary": "A large Shiva temple with the biggest temple chariot in Tamil Nadu.",
+   "history": "The Thyagaraja temple at Tiruvarur is famed for its huge 'Aazhi Ther', the largest temple car in Tamil Nadu, and as the birthplace of the great Carnatic composer Thyagaraja."
+  },
+  {
+   "id": "tiruvarur-a2",
+   "district": "tiruvarur",
+   "type": "attraction",
+   "icon": "🛶",
+   "name": "Muthupet Lagoon",
+   "lat": 10.4,
+   "lng": 79.5,
+   "rating": 4.2,
+   "timings": "8:00 AM – 5:00 PM",
+   "entry": 0,
+   "bestTime": "Cooler months; boat safari",
+   "summary": "A mangrove lagoon at the Kaveri delta's mouth, rich in birdlife.",
+   "history": "The Muthupet mangroves, where the Kaveri distributaries meet the sea, form a green lagoon explored by boat, home to migratory birds, otters and the occasional dolphin."
+  },
+  {
+   "id": "vellore-a1",
+   "district": "vellore",
+   "type": "attraction",
+   "icon": "🏰",
+   "name": "Vellore Fort & Jalakandeswarar Temple",
+   "lat": 12.92,
+   "lng": 79.13,
+   "rating": 4.5,
+   "timings": "9:00 AM – 5:00 PM",
+   "entry": 0,
+   "bestTime": "Morning; temple and museum inside",
+   "summary": "A moated 16th-century fort enclosing a fine Vijayanagara temple.",
+   "history": "Vellore Fort, built by the Vijayanagara kings and later held by the Marathas and British, encloses the sculpture-rich Jalakandeswarar temple, a church, a mosque and a museum, and saw the 1806 sepoy mutiny."
+  },
+  {
+   "id": "vellore-a2",
+   "district": "vellore",
+   "type": "attraction",
+   "icon": "🛕",
+   "name": "Sripuram Golden Temple",
+   "lat": 12.865,
+   "lng": 79.152,
+   "rating": 4.6,
+   "timings": "8:00 AM – 8:00 PM",
+   "entry": 0,
+   "bestTime": "Evenings, when it is lit",
+   "summary": "A temple covered in gold, set in a star-shaped path.",
+   "history": "At Thirumalaikodi near Vellore, the Sripuram Lakshmi Narayani temple is clad in real gold and set within a star-shaped meditation path, glowing at night."
+  },
+  {
+   "id": "viluppuram-a1",
+   "district": "viluppuram",
+   "type": "attraction",
+   "icon": "🏰",
+   "name": "Gingee Fort (Senji)",
+   "lat": 12.253,
+   "lng": 79.407,
+   "rating": 4.5,
+   "timings": "9:00 AM – 5:00 PM",
+   "entry": 25,
+   "bestTime": "Morning; wear good shoes",
+   "summary": "The 'Troy of the East', a vast hill fort across three hills.",
+   "history": "Gingee Fort, spread over three hills linked by ramparts, was called the most impregnable fortress in India. Held by the Nayaks, Marathas, Mughals, French and British, its granaries, temples and Kalyana Mahal survive."
+  },
+  {
+   "id": "viluppuram-a2",
+   "district": "viluppuram",
+   "type": "attraction",
+   "icon": "🛕",
+   "name": "Melmalayanur Angala Parameswari Temple",
+   "lat": 12.16,
+   "lng": 79.23,
+   "rating": 4.4,
+   "timings": "6:00 AM – 8:00 PM",
+   "entry": 0,
+   "bestTime": "Maasi Magam festival",
+   "summary": "A powerful Amman temple famous for its night festival.",
+   "history": "The Angala Parameswari temple at Melmalayanur draws huge crowds for its Maasi Magam 'Mayana Kollai' festival, a dramatic overnight ritual."
+  },
+  {
+   "id": "virudhunagar-a1",
+   "district": "virudhunagar",
+   "type": "attraction",
+   "icon": "🛕",
+   "name": "Srivilliputhur Andal Temple",
+   "lat": 9.5127,
+   "lng": 77.6323,
+   "rating": 4.8,
+   "timings": "6:00 AM – 12:30 PM, 4:00 – 9:00 PM",
+   "entry": 0,
+   "bestTime": "Aadi Pooram; Margazhi",
+   "summary": "The temple whose 11-tier tower is on the Tamil Nadu state emblem.",
+   "history": "Srivilliputhur is the birthplace of the saint-poet Andal. Its 11-tier rajagopuram, about 59 m tall, is the model for the Tamil Nadu government's official emblem."
+  },
+  {
+   "id": "virudhunagar-a2",
+   "district": "virudhunagar",
+   "type": "attraction",
+   "icon": "🐿️",
+   "name": "Grizzled Giant Squirrel Sanctuary",
+   "lat": 9.472,
+   "lng": 77.628,
+   "rating": 4.4,
+   "timings": "8:00 AM – 5:00 PM",
+   "entry": 30,
+   "bestTime": "November to February",
+   "summary": "A hill forest protecting the rare grizzled giant squirrel.",
+   "history": "At the Western Ghats' foothills, this sanctuary protects the rare grizzled giant squirrel; in 2021 it merged with Megamalai to form Tamil Nadu's fifth tiger reserve."
+  },
+  {
+   "id": "virudhunagar-a3",
+   "district": "virudhunagar",
+   "type": "attraction",
+   "icon": "🎆",
+   "name": "Sivakasi (Fireworks town)",
+   "lat": 9.4499,
+   "lng": 77.7956,
+   "rating": 4.0,
+   "timings": "Factory visits by permission only",
+   "entry": 0,
+   "bestTime": "Weekdays; busy before Deepavali",
+   "summary": "The town that makes most of India's firecrackers and matches.",
+   "history": "Called 'Kutti Japan' by Gandhi for its industrious spirit, Sivakasi is the heart of India's fireworks, safety-match and printing industries. Factory visits need prior permission."
+  },
+  {
+   "id": "virudhunagar-a4",
+   "district": "virudhunagar",
+   "type": "attraction",
+   "icon": "💧",
+   "name": "Ayyanar Falls, Rajapalayam",
+   "lat": 9.436,
+   "lng": 77.493,
+   "rating": 4.2,
+   "timings": "7:00 AM – 5:00 PM",
+   "entry": 0,
+   "bestTime": "After the monsoon (Oct–Jan)",
+   "summary": "A Western Ghats waterfall west of Rajapalayam.",
+   "history": "Ayyanar Falls lies in the Western Ghats west of Rajapalayam, with a small Ayyanar shrine by the stream — a popular local weekend trek, best after the north-east monsoon."
+  }
+ ],
+ "restaurants": [
+  {
+   "id": "ariyalur-r1",
+   "district": "ariyalur",
+   "type": "restaurant",
+   "icon": "🥞",
+   "name": "Ariyalur Veg Tiffin Centre",
+   "lat": 11.134,
+   "lng": 79.068,
+   "rating": 4.0,
+   "phone": "+91 90000 4800",
+   "veg": true,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 55,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ],
+      [
+       "17:00",
+       "21:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Veg Meals",
+     "price": 100,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Filter Coffee",
+     "price": 20,
+     "slots": [
+      [
+       "06:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ariyalur-r2",
+   "district": "ariyalur",
+   "type": "restaurant",
+   "icon": "🍗",
+   "name": "Ariyalur Biryani House",
+   "lat": 11.14,
+   "lng": 79.068,
+   "rating": 4.2,
+   "phone": "+91 90000 4800",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Chicken Biryani",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Mutton Biryani",
+     "price": 230,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Chicken 65",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Parotta",
+     "price": 20,
+     "slots": [
+      [
+       "19:00",
+       "22:30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chengalpattu-r1",
+   "district": "chengalpattu",
+   "type": "restaurant",
+   "icon": "🥞",
+   "name": "Chengalpattu Veg Tiffin Centre",
+   "lat": 12.684,
+   "lng": 79.968,
+   "rating": 4.0,
+   "phone": "+91 90000 6055",
+   "veg": true,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 55,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ],
+      [
+       "17:00",
+       "21:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Veg Meals",
+     "price": 100,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Filter Coffee",
+     "price": 20,
+     "slots": [
+      [
+       "06:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chengalpattu-r2",
+   "district": "chengalpattu",
+   "type": "restaurant",
+   "icon": "🍗",
+   "name": "Chengalpattu Biryani House",
+   "lat": 12.69,
+   "lng": 79.968,
+   "rating": 4.2,
+   "phone": "+91 90000 6055",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Chicken Biryani",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Mutton Biryani",
+     "price": 230,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Chicken 65",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Parotta",
+     "price": 20,
+     "slots": [
+      [
+       "19:00",
+       "22:30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chennai-r1",
+   "district": "chennai",
+   "type": "restaurant",
+   "icon": "🥞",
+   "name": "Chennai Veg Tiffin Centre",
+   "lat": 13.074,
+   "lng": 80.258,
+   "rating": 4.0,
+   "phone": "+91 90000 3603",
+   "veg": true,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 55,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ],
+      [
+       "17:00",
+       "21:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Veg Meals",
+     "price": 100,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Filter Coffee",
+     "price": 20,
+     "slots": [
+      [
+       "06:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chennai-r2",
+   "district": "chennai",
+   "type": "restaurant",
+   "icon": "🍗",
+   "name": "Chennai Biryani House",
+   "lat": 13.08,
+   "lng": 80.258,
+   "rating": 4.2,
+   "phone": "+91 90000 3603",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Chicken Biryani",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Mutton Biryani",
+     "price": 230,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Chicken 65",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Parotta",
+     "price": 20,
+     "slots": [
+      [
+       "19:00",
+       "22:30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chennai-r3",
+   "district": "chennai",
+   "type": "restaurant",
+   "icon": "🍛",
+   "name": "Chennai Mess",
+   "lat": 13.086,
+   "lng": 80.258,
+   "rating": 4.4,
+   "phone": "+91 90000 3603",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Non-veg Meals",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Fish Fry",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "22:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 50,
+     "slots": [
+      [
+       "17:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "coimbatore-r1",
+   "district": "coimbatore",
+   "type": "restaurant",
+   "icon": "🥞",
+   "name": "Coimbatore Veg Tiffin Centre",
+   "lat": 11.014,
+   "lng": 76.948,
+   "rating": 4.0,
+   "phone": "+91 90000 9979",
+   "veg": true,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 55,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ],
+      [
+       "17:00",
+       "21:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Veg Meals",
+     "price": 100,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Filter Coffee",
+     "price": 20,
+     "slots": [
+      [
+       "06:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "coimbatore-r2",
+   "district": "coimbatore",
+   "type": "restaurant",
+   "icon": "🍗",
+   "name": "Coimbatore Biryani House",
+   "lat": 11.02,
+   "lng": 76.948,
+   "rating": 4.2,
+   "phone": "+91 90000 9979",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Chicken Biryani",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Mutton Biryani",
+     "price": 230,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Chicken 65",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Parotta",
+     "price": 20,
+     "slots": [
+      [
+       "19:00",
+       "22:30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "coimbatore-r3",
+   "district": "coimbatore",
+   "type": "restaurant",
+   "icon": "🍛",
+   "name": "Coimbatore Mess",
+   "lat": 11.026,
+   "lng": 76.948,
+   "rating": 4.4,
+   "phone": "+91 90000 9979",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Non-veg Meals",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Fish Fry",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "22:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 50,
+     "slots": [
+      [
+       "17:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cuddalore-r1",
+   "district": "cuddalore",
+   "type": "restaurant",
+   "icon": "🥞",
+   "name": "Cuddalore Veg Tiffin Centre",
+   "lat": 11.744,
+   "lng": 79.738,
+   "rating": 4.0,
+   "phone": "+91 90000 6482",
+   "veg": true,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 55,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ],
+      [
+       "17:00",
+       "21:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Veg Meals",
+     "price": 100,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Filter Coffee",
+     "price": 20,
+     "slots": [
+      [
+       "06:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cuddalore-r2",
+   "district": "cuddalore",
+   "type": "restaurant",
+   "icon": "🍗",
+   "name": "Cuddalore Biryani House",
+   "lat": 11.75,
+   "lng": 79.738,
+   "rating": 4.2,
+   "phone": "+91 90000 6482",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Chicken Biryani",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Mutton Biryani",
+     "price": 230,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Chicken 65",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Parotta",
+     "price": 20,
+     "slots": [
+      [
+       "19:00",
+       "22:30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dharmapuri-r1",
+   "district": "dharmapuri",
+   "type": "restaurant",
+   "icon": "🥞",
+   "name": "Dharmapuri Veg Tiffin Centre",
+   "lat": 12.124,
+   "lng": 78.148,
+   "rating": 4.0,
+   "phone": "+91 90000 4175",
+   "veg": true,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 55,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ],
+      [
+       "17:00",
+       "21:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Veg Meals",
+     "price": 100,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Filter Coffee",
+     "price": 20,
+     "slots": [
+      [
+       "06:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dharmapuri-r2",
+   "district": "dharmapuri",
+   "type": "restaurant",
+   "icon": "🍗",
+   "name": "Dharmapuri Biryani House",
+   "lat": 12.13,
+   "lng": 78.148,
+   "rating": 4.2,
+   "phone": "+91 90000 4175",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Chicken Biryani",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Mutton Biryani",
+     "price": 230,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Chicken 65",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Parotta",
+     "price": 20,
+     "slots": [
+      [
+       "19:00",
+       "22:30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dindigul-r1",
+   "district": "dindigul",
+   "type": "restaurant",
+   "icon": "🥞",
+   "name": "Dindigul Veg Tiffin Centre",
+   "lat": 10.354,
+   "lng": 77.968,
+   "rating": 4.0,
+   "phone": "+91 90000 5550",
+   "veg": true,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 55,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ],
+      [
+       "17:00",
+       "21:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Veg Meals",
+     "price": 100,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Filter Coffee",
+     "price": 20,
+     "slots": [
+      [
+       "06:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dindigul-r2",
+   "district": "dindigul",
+   "type": "restaurant",
+   "icon": "🍗",
+   "name": "Dindigul Biryani House",
+   "lat": 10.36,
+   "lng": 77.968,
+   "rating": 4.2,
+   "phone": "+91 90000 5550",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Chicken Biryani",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Mutton Biryani",
+     "price": 230,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Chicken 65",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Parotta",
+     "price": 20,
+     "slots": [
+      [
+       "19:00",
+       "22:30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "erode-r1",
+   "district": "erode",
+   "type": "restaurant",
+   "icon": "🥞",
+   "name": "Erode Veg Tiffin Centre",
+   "lat": 11.334,
+   "lng": 77.708,
+   "rating": 4.0,
+   "phone": "+91 90000 9307",
+   "veg": true,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 55,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ],
+      [
+       "17:00",
+       "21:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Veg Meals",
+     "price": 100,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Filter Coffee",
+     "price": 20,
+     "slots": [
+      [
+       "06:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "erode-r2",
+   "district": "erode",
+   "type": "restaurant",
+   "icon": "🍗",
+   "name": "Erode Biryani House",
+   "lat": 11.34,
+   "lng": 77.708,
+   "rating": 4.2,
+   "phone": "+91 90000 9307",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Chicken Biryani",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Mutton Biryani",
+     "price": 230,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Chicken 65",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Parotta",
+     "price": 20,
+     "slots": [
+      [
+       "19:00",
+       "22:30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kallakurichi-r1",
+   "district": "kallakurichi",
+   "type": "restaurant",
+   "icon": "🥞",
+   "name": "Kallakurichi Veg Tiffin Centre",
+   "lat": 11.734,
+   "lng": 78.948,
+   "rating": 4.0,
+   "phone": "+91 90000 8589",
+   "veg": true,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 55,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ],
+      [
+       "17:00",
+       "21:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Veg Meals",
+     "price": 100,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Filter Coffee",
+     "price": 20,
+     "slots": [
+      [
+       "06:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kallakurichi-r2",
+   "district": "kallakurichi",
+   "type": "restaurant",
+   "icon": "🍗",
+   "name": "Kallakurichi Biryani House",
+   "lat": 11.74,
+   "lng": 78.948,
+   "rating": 4.2,
+   "phone": "+91 90000 8589",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Chicken Biryani",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Mutton Biryani",
+     "price": 230,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Chicken 65",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Parotta",
+     "price": 20,
+     "slots": [
+      [
+       "19:00",
+       "22:30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kancheepuram-r1",
+   "district": "kancheepuram",
+   "type": "restaurant",
+   "icon": "🥞",
+   "name": "Kancheepuram Veg Tiffin Centre",
+   "lat": 12.834,
+   "lng": 79.688,
+   "rating": 4.0,
+   "phone": "+91 90000 1237",
+   "veg": true,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 55,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ],
+      [
+       "17:00",
+       "21:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Veg Meals",
+     "price": 100,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Filter Coffee",
+     "price": 20,
+     "slots": [
+      [
+       "06:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kancheepuram-r2",
+   "district": "kancheepuram",
+   "type": "restaurant",
+   "icon": "🍗",
+   "name": "Kancheepuram Biryani House",
+   "lat": 12.84,
+   "lng": 79.688,
+   "rating": 4.2,
+   "phone": "+91 90000 1237",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Chicken Biryani",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Mutton Biryani",
+     "price": 230,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Chicken 65",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Parotta",
+     "price": 20,
+     "slots": [
+      [
+       "19:00",
+       "22:30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kanyakumari-r1",
+   "district": "kanyakumari",
+   "type": "restaurant",
+   "icon": "🥞",
+   "name": "Kanyakumari Veg Tiffin Centre",
+   "lat": 8.084,
+   "lng": 77.528,
+   "rating": 4.0,
+   "phone": "+91 90000 7775",
+   "veg": true,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 55,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ],
+      [
+       "17:00",
+       "21:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Veg Meals",
+     "price": 100,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Filter Coffee",
+     "price": 20,
+     "slots": [
+      [
+       "06:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kanyakumari-r2",
+   "district": "kanyakumari",
+   "type": "restaurant",
+   "icon": "🍗",
+   "name": "Kanyakumari Biryani House",
+   "lat": 8.09,
+   "lng": 77.528,
+   "rating": 4.2,
+   "phone": "+91 90000 7775",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Chicken Biryani",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Mutton Biryani",
+     "price": 230,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Chicken 65",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Parotta",
+     "price": 20,
+     "slots": [
+      [
+       "19:00",
+       "22:30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "karur-r1",
+   "district": "karur",
+   "type": "restaurant",
+   "icon": "🥞",
+   "name": "Karur Veg Tiffin Centre",
+   "lat": 10.954,
+   "lng": 78.068,
+   "rating": 4.0,
+   "phone": "+91 90000 3836",
+   "veg": true,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 55,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ],
+      [
+       "17:00",
+       "21:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Veg Meals",
+     "price": 100,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Filter Coffee",
+     "price": 20,
+     "slots": [
+      [
+       "06:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "karur-r2",
+   "district": "karur",
+   "type": "restaurant",
+   "icon": "🍗",
+   "name": "Karur Biryani House",
+   "lat": 10.96,
+   "lng": 78.068,
+   "rating": 4.2,
+   "phone": "+91 90000 3836",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Chicken Biryani",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Mutton Biryani",
+     "price": 230,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Chicken 65",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Parotta",
+     "price": 20,
+     "slots": [
+      [
+       "19:00",
+       "22:30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "krishnagiri-r1",
+   "district": "krishnagiri",
+   "type": "restaurant",
+   "icon": "🥞",
+   "name": "Krishnagiri Veg Tiffin Centre",
+   "lat": 12.514,
+   "lng": 78.198,
+   "rating": 4.0,
+   "phone": "+91 90000 5269",
+   "veg": true,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 55,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ],
+      [
+       "17:00",
+       "21:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Veg Meals",
+     "price": 100,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Filter Coffee",
+     "price": 20,
+     "slots": [
+      [
+       "06:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "krishnagiri-r2",
+   "district": "krishnagiri",
+   "type": "restaurant",
+   "icon": "🍗",
+   "name": "Krishnagiri Biryani House",
+   "lat": 12.52,
+   "lng": 78.198,
+   "rating": 4.2,
+   "phone": "+91 90000 5269",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Chicken Biryani",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Mutton Biryani",
+     "price": 230,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Chicken 65",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Parotta",
+     "price": 20,
+     "slots": [
+      [
+       "19:00",
+       "22:30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "madurai-r1",
+   "district": "madurai",
+   "type": "restaurant",
+   "icon": "🥞",
+   "name": "Madurai Veg Tiffin Centre",
+   "lat": 9.924,
+   "lng": 78.108,
+   "rating": 4.0,
+   "phone": "+91 90000 3333",
+   "veg": true,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 55,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ],
+      [
+       "17:00",
+       "21:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Veg Meals",
+     "price": 100,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Filter Coffee",
+     "price": 20,
+     "slots": [
+      [
+       "06:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "madurai-r2",
+   "district": "madurai",
+   "type": "restaurant",
+   "icon": "🍗",
+   "name": "Madurai Biryani House",
+   "lat": 9.93,
+   "lng": 78.108,
+   "rating": 4.2,
+   "phone": "+91 90000 3333",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Chicken Biryani",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Mutton Biryani",
+     "price": 230,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Chicken 65",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Parotta",
+     "price": 20,
+     "slots": [
+      [
+       "19:00",
+       "22:30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "madurai-r3",
+   "district": "madurai",
+   "type": "restaurant",
+   "icon": "🍛",
+   "name": "Madurai Mess",
+   "lat": 9.936,
+   "lng": 78.108,
+   "rating": 4.4,
+   "phone": "+91 90000 3333",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Non-veg Meals",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Fish Fry",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "22:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 50,
+     "slots": [
+      [
+       "17:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mayiladuthurai-r1",
+   "district": "mayiladuthurai",
+   "type": "restaurant",
+   "icon": "🥞",
+   "name": "Mayiladuthurai Veg Tiffin Centre",
+   "lat": 11.094,
+   "lng": 79.638,
+   "rating": 4.0,
+   "phone": "+91 90000 3085",
+   "veg": true,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 55,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ],
+      [
+       "17:00",
+       "21:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Veg Meals",
+     "price": 100,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Filter Coffee",
+     "price": 20,
+     "slots": [
+      [
+       "06:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mayiladuthurai-r2",
+   "district": "mayiladuthurai",
+   "type": "restaurant",
+   "icon": "🍗",
+   "name": "Mayiladuthurai Biryani House",
+   "lat": 11.1,
+   "lng": 79.638,
+   "rating": 4.2,
+   "phone": "+91 90000 3085",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Chicken Biryani",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Mutton Biryani",
+     "price": 230,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Chicken 65",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Parotta",
+     "price": 20,
+     "slots": [
+      [
+       "19:00",
+       "22:30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nagapattinam-r1",
+   "district": "nagapattinam",
+   "type": "restaurant",
+   "icon": "🥞",
+   "name": "Nagapattinam Veg Tiffin Centre",
+   "lat": 10.764,
+   "lng": 79.828,
+   "rating": 4.0,
+   "phone": "+91 90000 2714",
+   "veg": true,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 55,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ],
+      [
+       "17:00",
+       "21:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Veg Meals",
+     "price": 100,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Filter Coffee",
+     "price": 20,
+     "slots": [
+      [
+       "06:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nagapattinam-r2",
+   "district": "nagapattinam",
+   "type": "restaurant",
+   "icon": "🍗",
+   "name": "Nagapattinam Biryani House",
+   "lat": 10.77,
+   "lng": 79.828,
+   "rating": 4.2,
+   "phone": "+91 90000 2714",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Chicken Biryani",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Mutton Biryani",
+     "price": 230,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Chicken 65",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Parotta",
+     "price": 20,
+     "slots": [
+      [
+       "19:00",
+       "22:30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "namakkal-r1",
+   "district": "namakkal",
+   "type": "restaurant",
+   "icon": "🥞",
+   "name": "Namakkal Veg Tiffin Centre",
+   "lat": 11.214,
+   "lng": 78.158,
+   "rating": 4.0,
+   "phone": "+91 90000 2654",
+   "veg": true,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 55,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ],
+      [
+       "17:00",
+       "21:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Veg Meals",
+     "price": 100,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Filter Coffee",
+     "price": 20,
+     "slots": [
+      [
+       "06:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "namakkal-r2",
+   "district": "namakkal",
+   "type": "restaurant",
+   "icon": "🍗",
+   "name": "Namakkal Biryani House",
+   "lat": 11.22,
+   "lng": 78.158,
+   "rating": 4.2,
+   "phone": "+91 90000 2654",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Chicken Biryani",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Mutton Biryani",
+     "price": 230,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Chicken 65",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Parotta",
+     "price": 20,
+     "slots": [
+      [
+       "19:00",
+       "22:30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nilgiris-r1",
+   "district": "nilgiris",
+   "type": "restaurant",
+   "icon": "🥞",
+   "name": "Nilgiris (Ooty) Veg Tiffin Centre",
+   "lat": 11.404,
+   "lng": 76.688,
+   "rating": 4.0,
+   "phone": "+91 90000 4802",
+   "veg": true,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 55,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ],
+      [
+       "17:00",
+       "21:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Veg Meals",
+     "price": 100,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Filter Coffee",
+     "price": 20,
+     "slots": [
+      [
+       "06:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nilgiris-r2",
+   "district": "nilgiris",
+   "type": "restaurant",
+   "icon": "🍗",
+   "name": "Nilgiris (Ooty) Biryani House",
+   "lat": 11.41,
+   "lng": 76.688,
+   "rating": 4.2,
+   "phone": "+91 90000 4802",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Chicken Biryani",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Mutton Biryani",
+     "price": 230,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Chicken 65",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Parotta",
+     "price": 20,
+     "slots": [
+      [
+       "19:00",
+       "22:30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "perambalur-r1",
+   "district": "perambalur",
+   "type": "restaurant",
+   "icon": "🥞",
+   "name": "Perambalur Veg Tiffin Centre",
+   "lat": 11.224,
+   "lng": 78.868,
+   "rating": 4.0,
+   "phone": "+91 90000 5935",
+   "veg": true,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 55,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ],
+      [
+       "17:00",
+       "21:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Veg Meals",
+     "price": 100,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Filter Coffee",
+     "price": 20,
+     "slots": [
+      [
+       "06:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "perambalur-r2",
+   "district": "perambalur",
+   "type": "restaurant",
+   "icon": "🍗",
+   "name": "Perambalur Biryani House",
+   "lat": 11.23,
+   "lng": 78.868,
+   "rating": 4.2,
+   "phone": "+91 90000 5935",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Chicken Biryani",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Mutton Biryani",
+     "price": 230,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Chicken 65",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Parotta",
+     "price": 20,
+     "slots": [
+      [
+       "19:00",
+       "22:30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pudukkottai-r1",
+   "district": "pudukkottai",
+   "type": "restaurant",
+   "icon": "🥞",
+   "name": "Pudukkottai Veg Tiffin Centre",
+   "lat": 10.374,
+   "lng": 78.808,
+   "rating": 4.0,
+   "phone": "+91 90000 3607",
+   "veg": true,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 55,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ],
+      [
+       "17:00",
+       "21:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Veg Meals",
+     "price": 100,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Filter Coffee",
+     "price": 20,
+     "slots": [
+      [
+       "06:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pudukkottai-r2",
+   "district": "pudukkottai",
+   "type": "restaurant",
+   "icon": "🍗",
+   "name": "Pudukkottai Biryani House",
+   "lat": 10.38,
+   "lng": 78.808,
+   "rating": 4.2,
+   "phone": "+91 90000 3607",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Chicken Biryani",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Mutton Biryani",
+     "price": 230,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Chicken 65",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Parotta",
+     "price": 20,
+     "slots": [
+      [
+       "19:00",
+       "22:30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ramanathapuram-r1",
+   "district": "ramanathapuram",
+   "type": "restaurant",
+   "icon": "🥞",
+   "name": "Ramanathapuram Veg Tiffin Centre",
+   "lat": 9.364,
+   "lng": 78.818,
+   "rating": 4.0,
+   "phone": "+91 90000 2179",
+   "veg": true,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 55,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ],
+      [
+       "17:00",
+       "21:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Veg Meals",
+     "price": 100,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Filter Coffee",
+     "price": 20,
+     "slots": [
+      [
+       "06:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ramanathapuram-r2",
+   "district": "ramanathapuram",
+   "type": "restaurant",
+   "icon": "🍗",
+   "name": "Ramanathapuram Biryani House",
+   "lat": 9.37,
+   "lng": 78.818,
+   "rating": 4.2,
+   "phone": "+91 90000 2179",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Chicken Biryani",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Mutton Biryani",
+     "price": 230,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Chicken 65",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Parotta",
+     "price": 20,
+     "slots": [
+      [
+       "19:00",
+       "22:30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ranipet-r1",
+   "district": "ranipet",
+   "type": "restaurant",
+   "icon": "🥞",
+   "name": "Ranipet Veg Tiffin Centre",
+   "lat": 12.924,
+   "lng": 79.318,
+   "rating": 4.0,
+   "phone": "+91 90000 9146",
+   "veg": true,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 55,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ],
+      [
+       "17:00",
+       "21:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Veg Meals",
+     "price": 100,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Filter Coffee",
+     "price": 20,
+     "slots": [
+      [
+       "06:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ranipet-r2",
+   "district": "ranipet",
+   "type": "restaurant",
+   "icon": "🍗",
+   "name": "Ranipet Biryani House",
+   "lat": 12.93,
+   "lng": 79.318,
+   "rating": 4.2,
+   "phone": "+91 90000 9146",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Chicken Biryani",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Mutton Biryani",
+     "price": 230,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Chicken 65",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Parotta",
+     "price": 20,
+     "slots": [
+      [
+       "19:00",
+       "22:30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "salem-r1",
+   "district": "salem",
+   "type": "restaurant",
+   "icon": "🥞",
+   "name": "Salem Veg Tiffin Centre",
+   "lat": 11.654,
+   "lng": 78.138,
+   "rating": 4.0,
+   "phone": "+91 90000 8757",
+   "veg": true,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 55,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ],
+      [
+       "17:00",
+       "21:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Veg Meals",
+     "price": 100,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Filter Coffee",
+     "price": 20,
+     "slots": [
+      [
+       "06:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "salem-r2",
+   "district": "salem",
+   "type": "restaurant",
+   "icon": "🍗",
+   "name": "Salem Biryani House",
+   "lat": 11.66,
+   "lng": 78.138,
+   "rating": 4.2,
+   "phone": "+91 90000 8757",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Chicken Biryani",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Mutton Biryani",
+     "price": 230,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Chicken 65",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Parotta",
+     "price": 20,
+     "slots": [
+      [
+       "19:00",
+       "22:30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sivaganga-r1",
+   "district": "sivaganga",
+   "type": "restaurant",
+   "icon": "🥞",
+   "name": "Sivaganga Veg Tiffin Centre",
+   "lat": 9.844,
+   "lng": 78.468,
+   "rating": 4.0,
+   "phone": "+91 90000 6109",
+   "veg": true,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 55,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ],
+      [
+       "17:00",
+       "21:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Veg Meals",
+     "price": 100,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Filter Coffee",
+     "price": 20,
+     "slots": [
+      [
+       "06:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sivaganga-r2",
+   "district": "sivaganga",
+   "type": "restaurant",
+   "icon": "🍗",
+   "name": "Sivaganga Biryani House",
+   "lat": 9.85,
+   "lng": 78.468,
+   "rating": 4.2,
+   "phone": "+91 90000 6109",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Chicken Biryani",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Mutton Biryani",
+     "price": 230,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Chicken 65",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Parotta",
+     "price": 20,
+     "slots": [
+      [
+       "19:00",
+       "22:30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tenkasi-r1",
+   "district": "tenkasi",
+   "type": "restaurant",
+   "icon": "🥞",
+   "name": "Tenkasi Veg Tiffin Centre",
+   "lat": 8.954,
+   "lng": 77.298,
+   "rating": 4.0,
+   "phone": "+91 90000 2511",
+   "veg": true,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 55,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ],
+      [
+       "17:00",
+       "21:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Veg Meals",
+     "price": 100,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Filter Coffee",
+     "price": 20,
+     "slots": [
+      [
+       "06:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tenkasi-r2",
+   "district": "tenkasi",
+   "type": "restaurant",
+   "icon": "🍗",
+   "name": "Tenkasi Biryani House",
+   "lat": 8.96,
+   "lng": 77.298,
+   "rating": 4.2,
+   "phone": "+91 90000 2511",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Chicken Biryani",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Mutton Biryani",
+     "price": 230,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Chicken 65",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Parotta",
+     "price": 20,
+     "slots": [
+      [
+       "19:00",
+       "22:30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "thanjavur-r1",
+   "district": "thanjavur",
+   "type": "restaurant",
+   "icon": "🥞",
+   "name": "Thanjavur Veg Tiffin Centre",
+   "lat": 10.784,
+   "lng": 79.128,
+   "rating": 4.0,
+   "phone": "+91 90000 6629",
+   "veg": true,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 55,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ],
+      [
+       "17:00",
+       "21:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Veg Meals",
+     "price": 100,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Filter Coffee",
+     "price": 20,
+     "slots": [
+      [
+       "06:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "thanjavur-r2",
+   "district": "thanjavur",
+   "type": "restaurant",
+   "icon": "🍗",
+   "name": "Thanjavur Biryani House",
+   "lat": 10.79,
+   "lng": 79.128,
+   "rating": 4.2,
+   "phone": "+91 90000 6629",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Chicken Biryani",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Mutton Biryani",
+     "price": 230,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Chicken 65",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Parotta",
+     "price": 20,
+     "slots": [
+      [
+       "19:00",
+       "22:30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "theni-r1",
+   "district": "theni",
+   "type": "restaurant",
+   "icon": "🥞",
+   "name": "Theni Veg Tiffin Centre",
+   "lat": 10.004,
+   "lng": 77.468,
+   "rating": 4.0,
+   "phone": "+91 90000 9454",
+   "veg": true,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 55,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ],
+      [
+       "17:00",
+       "21:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Veg Meals",
+     "price": 100,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Filter Coffee",
+     "price": 20,
+     "slots": [
+      [
+       "06:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "theni-r2",
+   "district": "theni",
+   "type": "restaurant",
+   "icon": "🍗",
+   "name": "Theni Biryani House",
+   "lat": 10.01,
+   "lng": 77.468,
+   "rating": 4.2,
+   "phone": "+91 90000 9454",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Chicken Biryani",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Mutton Biryani",
+     "price": 230,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Chicken 65",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Parotta",
+     "price": 20,
+     "slots": [
+      [
+       "19:00",
+       "22:30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "thoothukudi-r1",
+   "district": "thoothukudi",
+   "type": "restaurant",
+   "icon": "🥞",
+   "name": "Thoothukudi Veg Tiffin Centre",
+   "lat": 8.754,
+   "lng": 78.118,
+   "rating": 4.0,
+   "phone": "+91 90000 8751",
+   "veg": true,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 55,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ],
+      [
+       "17:00",
+       "21:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Veg Meals",
+     "price": 100,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Filter Coffee",
+     "price": 20,
+     "slots": [
+      [
+       "06:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "thoothukudi-r2",
+   "district": "thoothukudi",
+   "type": "restaurant",
+   "icon": "🍗",
+   "name": "Thoothukudi Biryani House",
+   "lat": 8.76,
+   "lng": 78.118,
+   "rating": 4.2,
+   "phone": "+91 90000 8751",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Chicken Biryani",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Mutton Biryani",
+     "price": 230,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Chicken 65",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Parotta",
+     "price": 20,
+     "slots": [
+      [
+       "19:00",
+       "22:30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tiruchirappalli-r1",
+   "district": "tiruchirappalli",
+   "type": "restaurant",
+   "icon": "🥞",
+   "name": "Tiruchirappalli Veg Tiffin Centre",
+   "lat": 10.784,
+   "lng": 78.688,
+   "rating": 4.0,
+   "phone": "+91 90000 7192",
+   "veg": true,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 55,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ],
+      [
+       "17:00",
+       "21:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Veg Meals",
+     "price": 100,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Filter Coffee",
+     "price": 20,
+     "slots": [
+      [
+       "06:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tiruchirappalli-r2",
+   "district": "tiruchirappalli",
+   "type": "restaurant",
+   "icon": "🍗",
+   "name": "Tiruchirappalli Biryani House",
+   "lat": 10.79,
+   "lng": 78.688,
+   "rating": 4.2,
+   "phone": "+91 90000 7192",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Chicken Biryani",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Mutton Biryani",
+     "price": 230,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Chicken 65",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Parotta",
+     "price": 20,
+     "slots": [
+      [
+       "19:00",
+       "22:30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tirunelveli-r1",
+   "district": "tirunelveli",
+   "type": "restaurant",
+   "icon": "🥞",
+   "name": "Tirunelveli Veg Tiffin Centre",
+   "lat": 8.704,
+   "lng": 77.748,
+   "rating": 4.0,
+   "phone": "+91 90000 4713",
+   "veg": true,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 55,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ],
+      [
+       "17:00",
+       "21:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Veg Meals",
+     "price": 100,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Filter Coffee",
+     "price": 20,
+     "slots": [
+      [
+       "06:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tirunelveli-r2",
+   "district": "tirunelveli",
+   "type": "restaurant",
+   "icon": "🍗",
+   "name": "Tirunelveli Biryani House",
+   "lat": 8.71,
+   "lng": 77.748,
+   "rating": 4.2,
+   "phone": "+91 90000 4713",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Chicken Biryani",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Mutton Biryani",
+     "price": 230,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Chicken 65",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Parotta",
+     "price": 20,
+     "slots": [
+      [
+       "19:00",
+       "22:30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tirupathur-r1",
+   "district": "tirupathur",
+   "type": "restaurant",
+   "icon": "🥞",
+   "name": "Tirupathur Veg Tiffin Centre",
+   "lat": 12.494,
+   "lng": 78.558,
+   "rating": 4.0,
+   "phone": "+91 90000 6587",
+   "veg": true,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 55,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ],
+      [
+       "17:00",
+       "21:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Veg Meals",
+     "price": 100,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Filter Coffee",
+     "price": 20,
+     "slots": [
+      [
+       "06:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tirupathur-r2",
+   "district": "tirupathur",
+   "type": "restaurant",
+   "icon": "🍗",
+   "name": "Tirupathur Biryani House",
+   "lat": 12.5,
+   "lng": 78.558,
+   "rating": 4.2,
+   "phone": "+91 90000 6587",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Chicken Biryani",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Mutton Biryani",
+     "price": 230,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Chicken 65",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Parotta",
+     "price": 20,
+     "slots": [
+      [
+       "19:00",
+       "22:30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tiruppur-r1",
+   "district": "tiruppur",
+   "type": "restaurant",
+   "icon": "🥞",
+   "name": "Tiruppur Veg Tiffin Centre",
+   "lat": 11.104,
+   "lng": 77.328,
+   "rating": 4.0,
+   "phone": "+91 90000 2469",
+   "veg": true,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 55,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ],
+      [
+       "17:00",
+       "21:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Veg Meals",
+     "price": 100,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Filter Coffee",
+     "price": 20,
+     "slots": [
+      [
+       "06:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tiruppur-r2",
+   "district": "tiruppur",
+   "type": "restaurant",
+   "icon": "🍗",
+   "name": "Tiruppur Biryani House",
+   "lat": 11.11,
+   "lng": 77.328,
+   "rating": 4.2,
+   "phone": "+91 90000 2469",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Chicken Biryani",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Mutton Biryani",
+     "price": 230,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Chicken 65",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Parotta",
+     "price": 20,
+     "slots": [
+      [
+       "19:00",
+       "22:30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tiruvallur-r1",
+   "district": "tiruvallur",
+   "type": "restaurant",
+   "icon": "🥞",
+   "name": "Tiruvallur Veg Tiffin Centre",
+   "lat": 13.134,
+   "lng": 79.898,
+   "rating": 4.0,
+   "phone": "+91 90000 7664",
+   "veg": true,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 55,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ],
+      [
+       "17:00",
+       "21:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Veg Meals",
+     "price": 100,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Filter Coffee",
+     "price": 20,
+     "slots": [
+      [
+       "06:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tiruvallur-r2",
+   "district": "tiruvallur",
+   "type": "restaurant",
+   "icon": "🍗",
+   "name": "Tiruvallur Biryani House",
+   "lat": 13.14,
+   "lng": 79.898,
+   "rating": 4.2,
+   "phone": "+91 90000 7664",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Chicken Biryani",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Mutton Biryani",
+     "price": 230,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Chicken 65",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Parotta",
+     "price": 20,
+     "slots": [
+      [
+       "19:00",
+       "22:30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tiruvannamalai-r1",
+   "district": "tiruvannamalai",
+   "type": "restaurant",
+   "icon": "🥞",
+   "name": "Tiruvannamalai Veg Tiffin Centre",
+   "lat": 12.224,
+   "lng": 79.058,
+   "rating": 4.0,
+   "phone": "+91 90000 4060",
+   "veg": true,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 55,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ],
+      [
+       "17:00",
+       "21:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Veg Meals",
+     "price": 100,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Filter Coffee",
+     "price": 20,
+     "slots": [
+      [
+       "06:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tiruvannamalai-r2",
+   "district": "tiruvannamalai",
+   "type": "restaurant",
+   "icon": "🍗",
+   "name": "Tiruvannamalai Biryani House",
+   "lat": 12.23,
+   "lng": 79.058,
+   "rating": 4.2,
+   "phone": "+91 90000 4060",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Chicken Biryani",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Mutton Biryani",
+     "price": 230,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Chicken 65",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Parotta",
+     "price": 20,
+     "slots": [
+      [
+       "19:00",
+       "22:30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tiruvarur-r1",
+   "district": "tiruvarur",
+   "type": "restaurant",
+   "icon": "🥞",
+   "name": "Tiruvarur Veg Tiffin Centre",
+   "lat": 10.764,
+   "lng": 79.628,
+   "rating": 4.0,
+   "phone": "+91 90000 9266",
+   "veg": true,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 55,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ],
+      [
+       "17:00",
+       "21:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Veg Meals",
+     "price": 100,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Filter Coffee",
+     "price": 20,
+     "slots": [
+      [
+       "06:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tiruvarur-r2",
+   "district": "tiruvarur",
+   "type": "restaurant",
+   "icon": "🍗",
+   "name": "Tiruvarur Biryani House",
+   "lat": 10.77,
+   "lng": 79.628,
+   "rating": 4.2,
+   "phone": "+91 90000 9266",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Chicken Biryani",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Mutton Biryani",
+     "price": 230,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Chicken 65",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Parotta",
+     "price": 20,
+     "slots": [
+      [
+       "19:00",
+       "22:30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vellore-r1",
+   "district": "vellore",
+   "type": "restaurant",
+   "icon": "🥞",
+   "name": "Vellore Veg Tiffin Centre",
+   "lat": 12.914,
+   "lng": 79.118,
+   "rating": 4.0,
+   "phone": "+91 90000 2829",
+   "veg": true,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 55,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ],
+      [
+       "17:00",
+       "21:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Veg Meals",
+     "price": 100,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Filter Coffee",
+     "price": 20,
+     "slots": [
+      [
+       "06:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vellore-r2",
+   "district": "vellore",
+   "type": "restaurant",
+   "icon": "🍗",
+   "name": "Vellore Biryani House",
+   "lat": 12.92,
+   "lng": 79.118,
+   "rating": 4.2,
+   "phone": "+91 90000 2829",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Chicken Biryani",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Mutton Biryani",
+     "price": 230,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Chicken 65",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Parotta",
+     "price": 20,
+     "slots": [
+      [
+       "19:00",
+       "22:30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "viluppuram-r1",
+   "district": "viluppuram",
+   "type": "restaurant",
+   "icon": "🥞",
+   "name": "Viluppuram Veg Tiffin Centre",
+   "lat": 11.934,
+   "lng": 79.478,
+   "rating": 4.0,
+   "phone": "+91 90000 1495",
+   "veg": true,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 55,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ],
+      [
+       "17:00",
+       "21:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Veg Meals",
+     "price": 100,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Filter Coffee",
+     "price": 20,
+     "slots": [
+      [
+       "06:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "viluppuram-r2",
+   "district": "viluppuram",
+   "type": "restaurant",
+   "icon": "🍗",
+   "name": "Viluppuram Biryani House",
+   "lat": 11.94,
+   "lng": 79.478,
+   "rating": 4.2,
+   "phone": "+91 90000 1495",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Chicken Biryani",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Mutton Biryani",
+     "price": 230,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Chicken 65",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Parotta",
+     "price": 20,
+     "slots": [
+      [
+       "19:00",
+       "22:30"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "virudhunagar-r1",
+   "district": "virudhunagar",
+   "type": "restaurant",
+   "icon": "🥞",
+   "name": "Virudhunagar (Rajapalayam) Veg Tiffin Centre",
+   "lat": 9.574,
+   "lng": 77.948,
+   "rating": 4.0,
+   "phone": "+91 90000 3623",
+   "veg": true,
+   "menu": [
+    {
+     "dish": "Idli",
+     "price": 30,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Dosa",
+     "price": 55,
+     "slots": [
+      [
+       "07:00",
+       "11:00"
+      ],
+      [
+       "17:00",
+       "21:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Veg Meals",
+     "price": 100,
+     "slots": [
+      [
+       "12:00",
+       "15:30"
+      ]
+     ]
+    },
+    {
+     "dish": "Filter Coffee",
+     "price": 20,
+     "slots": [
+      [
+       "06:00",
+       "22:00"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "virudhunagar-r2",
+   "district": "virudhunagar",
+   "type": "restaurant",
+   "icon": "🍗",
+   "name": "Virudhunagar (Rajapalayam) Biryani House",
+   "lat": 9.58,
+   "lng": 77.948,
+   "rating": 4.2,
+   "phone": "+91 90000 3623",
+   "veg": false,
+   "menu": [
+    {
+     "dish": "Chicken Biryani",
+     "price": 150,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Mutton Biryani",
+     "price": 230,
+     "slots": [
+      [
+       "12:00",
+       "16:00"
+      ],
+      [
+       "19:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Chicken 65",
+     "price": 130,
+     "slots": [
+      [
+       "12:00",
+       "23:00"
+      ]
+     ]
+    },
+    {
+     "dish": "Parotta",
+     "price": 20,
+     "slots": [
+      [
+       "19:00",
+       "22:30"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "services": [
+  {
+   "id": "ariyalur-htl",
+   "district": "ariyalur",
+   "type": "hotel",
+   "icon": "🏨",
+   "name": "Ariyalur Comfort Inn",
+   "lat": 11.134,
+   "lng": 79.074,
+   "rating": 4.0,
+   "phone": "+91 90000 5524",
+   "note": "Rooms from ₹1,200 / night (sample)"
+  },
+  {
+   "id": "ariyalur-hsp",
+   "district": "ariyalur",
+   "type": "hospital",
+   "icon": "🏥",
+   "name": "Government Hospital, Ariyalur",
+   "lat": 11.14,
+   "lng": 79.074,
+   "phone": "108",
+   "open24": true
+  },
+  {
+   "id": "ariyalur-pol",
+   "district": "ariyalur",
+   "type": "police",
+   "icon": "👮",
+   "name": "Ariyalur Police Station",
+   "lat": 11.146,
+   "lng": 79.074,
+   "phone": "100",
+   "open24": true
+  },
+  {
+   "id": "ariyalur-atm",
+   "district": "ariyalur",
+   "type": "atm",
+   "icon": "🏧",
+   "name": "ATM – Ariyalur",
+   "lat": 11.152,
+   "lng": 79.074,
+   "open24": true
+  },
+  {
+   "id": "chengalpattu-htl",
+   "district": "chengalpattu",
+   "type": "hotel",
+   "icon": "🏨",
+   "name": "Chengalpattu Comfort Inn",
+   "lat": 12.684,
+   "lng": 79.974,
+   "rating": 4.0,
+   "phone": "+91 90000 4640",
+   "note": "Rooms from ₹1,200 / night (sample)"
+  },
+  {
+   "id": "chengalpattu-hsp",
+   "district": "chengalpattu",
+   "type": "hospital",
+   "icon": "🏥",
+   "name": "Government Hospital, Chengalpattu",
+   "lat": 12.69,
+   "lng": 79.974,
+   "phone": "108",
+   "open24": true
+  },
+  {
+   "id": "chengalpattu-pol",
+   "district": "chengalpattu",
+   "type": "police",
+   "icon": "👮",
+   "name": "Chengalpattu Police Station",
+   "lat": 12.696,
+   "lng": 79.974,
+   "phone": "100",
+   "open24": true
+  },
+  {
+   "id": "chengalpattu-atm",
+   "district": "chengalpattu",
+   "type": "atm",
+   "icon": "🏧",
+   "name": "ATM – Chengalpattu",
+   "lat": 12.702,
+   "lng": 79.974,
+   "open24": true
+  },
+  {
+   "id": "chennai-htl",
+   "district": "chennai",
+   "type": "hotel",
+   "icon": "🏨",
+   "name": "Chennai Comfort Inn",
+   "lat": 13.074,
+   "lng": 80.264,
+   "rating": 4.0,
+   "phone": "+91 90000 1935",
+   "note": "Rooms from ₹1,200 / night (sample)"
+  },
+  {
+   "id": "chennai-hsp",
+   "district": "chennai",
+   "type": "hospital",
+   "icon": "🏥",
+   "name": "Government Hospital, Chennai",
+   "lat": 13.08,
+   "lng": 80.264,
+   "phone": "108",
+   "open24": true
+  },
+  {
+   "id": "chennai-pol",
+   "district": "chennai",
+   "type": "police",
+   "icon": "👮",
+   "name": "Chennai Police Station",
+   "lat": 13.086,
+   "lng": 80.264,
+   "phone": "100",
+   "open24": true
+  },
+  {
+   "id": "chennai-atm",
+   "district": "chennai",
+   "type": "atm",
+   "icon": "🏧",
+   "name": "ATM – Chennai",
+   "lat": 13.092,
+   "lng": 80.264,
+   "open24": true
+  },
+  {
+   "id": "coimbatore-htl",
+   "district": "coimbatore",
+   "type": "hotel",
+   "icon": "🏨",
+   "name": "Coimbatore Comfort Inn",
+   "lat": 11.014,
+   "lng": 76.954,
+   "rating": 4.0,
+   "phone": "+91 90000 2888",
+   "note": "Rooms from ₹1,200 / night (sample)"
+  },
+  {
+   "id": "coimbatore-hsp",
+   "district": "coimbatore",
+   "type": "hospital",
+   "icon": "🏥",
+   "name": "Government Hospital, Coimbatore",
+   "lat": 11.02,
+   "lng": 76.954,
+   "phone": "108",
+   "open24": true
+  },
+  {
+   "id": "coimbatore-pol",
+   "district": "coimbatore",
+   "type": "police",
+   "icon": "👮",
+   "name": "Coimbatore Police Station",
+   "lat": 11.026,
+   "lng": 76.954,
+   "phone": "100",
+   "open24": true
+  },
+  {
+   "id": "coimbatore-atm",
+   "district": "coimbatore",
+   "type": "atm",
+   "icon": "🏧",
+   "name": "ATM – Coimbatore",
+   "lat": 11.032,
+   "lng": 76.954,
+   "open24": true
+  },
+  {
+   "id": "cuddalore-htl",
+   "district": "cuddalore",
+   "type": "hotel",
+   "icon": "🏨",
+   "name": "Cuddalore Comfort Inn",
+   "lat": 11.744,
+   "lng": 79.744,
+   "rating": 4.0,
+   "phone": "+91 90000 2547",
+   "note": "Rooms from ₹1,200 / night (sample)"
+  },
+  {
+   "id": "cuddalore-hsp",
+   "district": "cuddalore",
+   "type": "hospital",
+   "icon": "🏥",
+   "name": "Government Hospital, Cuddalore",
+   "lat": 11.75,
+   "lng": 79.744,
+   "phone": "108",
+   "open24": true
+  },
+  {
+   "id": "cuddalore-pol",
+   "district": "cuddalore",
+   "type": "police",
+   "icon": "👮",
+   "name": "Cuddalore Police Station",
+   "lat": 11.756,
+   "lng": 79.744,
+   "phone": "100",
+   "open24": true
+  },
+  {
+   "id": "cuddalore-atm",
+   "district": "cuddalore",
+   "type": "atm",
+   "icon": "🏧",
+   "name": "ATM – Cuddalore",
+   "lat": 11.762,
+   "lng": 79.744,
+   "open24": true
+  },
+  {
+   "id": "dharmapuri-htl",
+   "district": "dharmapuri",
+   "type": "hotel",
+   "icon": "🏨",
+   "name": "Dharmapuri Comfort Inn",
+   "lat": 12.124,
+   "lng": 78.154,
+   "rating": 4.0,
+   "phone": "+91 90000 4501",
+   "note": "Rooms from ₹1,200 / night (sample)"
+  },
+  {
+   "id": "dharmapuri-hsp",
+   "district": "dharmapuri",
+   "type": "hospital",
+   "icon": "🏥",
+   "name": "Government Hospital, Dharmapuri",
+   "lat": 12.13,
+   "lng": 78.154,
+   "phone": "108",
+   "open24": true
+  },
+  {
+   "id": "dharmapuri-pol",
+   "district": "dharmapuri",
+   "type": "police",
+   "icon": "👮",
+   "name": "Dharmapuri Police Station",
+   "lat": 12.136,
+   "lng": 78.154,
+   "phone": "100",
+   "open24": true
+  },
+  {
+   "id": "dharmapuri-atm",
+   "district": "dharmapuri",
+   "type": "atm",
+   "icon": "🏧",
+   "name": "ATM – Dharmapuri",
+   "lat": 12.142,
+   "lng": 78.154,
+   "open24": true
+  },
+  {
+   "id": "dindigul-htl",
+   "district": "dindigul",
+   "type": "hotel",
+   "icon": "🏨",
+   "name": "Dindigul Comfort Inn",
+   "lat": 10.354,
+   "lng": 77.974,
+   "rating": 4.0,
+   "phone": "+91 90000 1150",
+   "note": "Rooms from ₹1,200 / night (sample)"
+  },
+  {
+   "id": "dindigul-hsp",
+   "district": "dindigul",
+   "type": "hospital",
+   "icon": "🏥",
+   "name": "Government Hospital, Dindigul",
+   "lat": 10.36,
+   "lng": 77.974,
+   "phone": "108",
+   "open24": true
+  },
+  {
+   "id": "dindigul-pol",
+   "district": "dindigul",
+   "type": "police",
+   "icon": "👮",
+   "name": "Dindigul Police Station",
+   "lat": 10.366,
+   "lng": 77.974,
+   "phone": "100",
+   "open24": true
+  },
+  {
+   "id": "dindigul-atm",
+   "district": "dindigul",
+   "type": "atm",
+   "icon": "🏧",
+   "name": "ATM – Dindigul",
+   "lat": 10.372,
+   "lng": 77.974,
+   "open24": true
+  },
+  {
+   "id": "erode-htl",
+   "district": "erode",
+   "type": "hotel",
+   "icon": "🏨",
+   "name": "Erode Comfort Inn",
+   "lat": 11.334,
+   "lng": 77.714,
+   "rating": 4.0,
+   "phone": "+91 90000 4444",
+   "note": "Rooms from ₹1,200 / night (sample)"
+  },
+  {
+   "id": "erode-hsp",
+   "district": "erode",
+   "type": "hospital",
+   "icon": "🏥",
+   "name": "Government Hospital, Erode",
+   "lat": 11.34,
+   "lng": 77.714,
+   "phone": "108",
+   "open24": true
+  },
+  {
+   "id": "erode-pol",
+   "district": "erode",
+   "type": "police",
+   "icon": "👮",
+   "name": "Erode Police Station",
+   "lat": 11.346,
+   "lng": 77.714,
+   "phone": "100",
+   "open24": true
+  },
+  {
+   "id": "erode-atm",
+   "district": "erode",
+   "type": "atm",
+   "icon": "🏧",
+   "name": "ATM – Erode",
+   "lat": 11.352,
+   "lng": 77.714,
+   "open24": true
+  },
+  {
+   "id": "kallakurichi-htl",
+   "district": "kallakurichi",
+   "type": "hotel",
+   "icon": "🏨",
+   "name": "Kallakurichi Comfort Inn",
+   "lat": 11.734,
+   "lng": 78.954,
+   "rating": 4.0,
+   "phone": "+91 90000 7224",
+   "note": "Rooms from ₹1,200 / night (sample)"
+  },
+  {
+   "id": "kallakurichi-hsp",
+   "district": "kallakurichi",
+   "type": "hospital",
+   "icon": "🏥",
+   "name": "Government Hospital, Kallakurichi",
+   "lat": 11.74,
+   "lng": 78.954,
+   "phone": "108",
+   "open24": true
+  },
+  {
+   "id": "kallakurichi-pol",
+   "district": "kallakurichi",
+   "type": "police",
+   "icon": "👮",
+   "name": "Kallakurichi Police Station",
+   "lat": 11.746,
+   "lng": 78.954,
+   "phone": "100",
+   "open24": true
+  },
+  {
+   "id": "kallakurichi-atm",
+   "district": "kallakurichi",
+   "type": "atm",
+   "icon": "🏧",
+   "name": "ATM – Kallakurichi",
+   "lat": 11.752,
+   "lng": 78.954,
+   "open24": true
+  },
+  {
+   "id": "kancheepuram-htl",
+   "district": "kancheepuram",
+   "type": "hotel",
+   "icon": "🏨",
+   "name": "Kancheepuram Comfort Inn",
+   "lat": 12.834,
+   "lng": 79.694,
+   "rating": 4.0,
+   "phone": "+91 90000 6366",
+   "note": "Rooms from ₹1,200 / night (sample)"
+  },
+  {
+   "id": "kancheepuram-hsp",
+   "district": "kancheepuram",
+   "type": "hospital",
+   "icon": "🏥",
+   "name": "Government Hospital, Kancheepuram",
+   "lat": 12.84,
+   "lng": 79.694,
+   "phone": "108",
+   "open24": true
+  },
+  {
+   "id": "kancheepuram-pol",
+   "district": "kancheepuram",
+   "type": "police",
+   "icon": "👮",
+   "name": "Kancheepuram Police Station",
+   "lat": 12.846,
+   "lng": 79.694,
+   "phone": "100",
+   "open24": true
+  },
+  {
+   "id": "kancheepuram-atm",
+   "district": "kancheepuram",
+   "type": "atm",
+   "icon": "🏧",
+   "name": "ATM – Kancheepuram",
+   "lat": 12.852,
+   "lng": 79.694,
+   "open24": true
+  },
+  {
+   "id": "kanyakumari-htl",
+   "district": "kanyakumari",
+   "type": "hotel",
+   "icon": "🏨",
+   "name": "Kanyakumari Comfort Inn",
+   "lat": 8.084,
+   "lng": 77.534,
+   "rating": 4.0,
+   "phone": "+91 90000 1755",
+   "note": "Rooms from ₹1,200 / night (sample)"
+  },
+  {
+   "id": "kanyakumari-hsp",
+   "district": "kanyakumari",
+   "type": "hospital",
+   "icon": "🏥",
+   "name": "Government Hospital, Kanyakumari",
+   "lat": 8.09,
+   "lng": 77.534,
+   "phone": "108",
+   "open24": true
+  },
+  {
+   "id": "kanyakumari-pol",
+   "district": "kanyakumari",
+   "type": "police",
+   "icon": "👮",
+   "name": "Kanyakumari Police Station",
+   "lat": 8.096,
+   "lng": 77.534,
+   "phone": "100",
+   "open24": true
+  },
+  {
+   "id": "kanyakumari-atm",
+   "district": "kanyakumari",
+   "type": "atm",
+   "icon": "🏧",
+   "name": "ATM – Kanyakumari",
+   "lat": 8.102,
+   "lng": 77.534,
+   "open24": true
+  },
+  {
+   "id": "karur-htl",
+   "district": "karur",
+   "type": "hotel",
+   "icon": "🏨",
+   "name": "Karur Comfort Inn",
+   "lat": 10.954,
+   "lng": 78.074,
+   "rating": 4.0,
+   "phone": "+91 90000 9753",
+   "note": "Rooms from ₹1,200 / night (sample)"
+  },
+  {
+   "id": "karur-hsp",
+   "district": "karur",
+   "type": "hospital",
+   "icon": "🏥",
+   "name": "Government Hospital, Karur",
+   "lat": 10.96,
+   "lng": 78.074,
+   "phone": "108",
+   "open24": true
+  },
+  {
+   "id": "karur-pol",
+   "district": "karur",
+   "type": "police",
+   "icon": "👮",
+   "name": "Karur Police Station",
+   "lat": 10.966,
+   "lng": 78.074,
+   "phone": "100",
+   "open24": true
+  },
+  {
+   "id": "karur-atm",
+   "district": "karur",
+   "type": "atm",
+   "icon": "🏧",
+   "name": "ATM – Karur",
+   "lat": 10.972,
+   "lng": 78.074,
+   "open24": true
+  },
+  {
+   "id": "krishnagiri-htl",
+   "district": "krishnagiri",
+   "type": "hotel",
+   "icon": "🏨",
+   "name": "Krishnagiri Comfort Inn",
+   "lat": 12.514,
+   "lng": 78.204,
+   "rating": 4.0,
+   "phone": "+91 90000 9100",
+   "note": "Rooms from ₹1,200 / night (sample)"
+  },
+  {
+   "id": "krishnagiri-hsp",
+   "district": "krishnagiri",
+   "type": "hospital",
+   "icon": "🏥",
+   "name": "Government Hospital, Krishnagiri",
+   "lat": 12.52,
+   "lng": 78.204,
+   "phone": "108",
+   "open24": true
+  },
+  {
+   "id": "krishnagiri-pol",
+   "district": "krishnagiri",
+   "type": "police",
+   "icon": "👮",
+   "name": "Krishnagiri Police Station",
+   "lat": 12.526,
+   "lng": 78.204,
+   "phone": "100",
+   "open24": true
+  },
+  {
+   "id": "krishnagiri-atm",
+   "district": "krishnagiri",
+   "type": "atm",
+   "icon": "🏧",
+   "name": "ATM – Krishnagiri",
+   "lat": 12.532,
+   "lng": 78.204,
+   "open24": true
+  },
+  {
+   "id": "madurai-htl",
+   "district": "madurai",
+   "type": "hotel",
+   "icon": "🏨",
+   "name": "Madurai Comfort Inn",
+   "lat": 9.924,
+   "lng": 78.114,
+   "rating": 4.0,
+   "phone": "+91 90000 8887",
+   "note": "Rooms from ₹1,200 / night (sample)"
+  },
+  {
+   "id": "madurai-hsp",
+   "district": "madurai",
+   "type": "hospital",
+   "icon": "🏥",
+   "name": "Government Hospital, Madurai",
+   "lat": 9.93,
+   "lng": 78.114,
+   "phone": "108",
+   "open24": true
+  },
+  {
+   "id": "madurai-pol",
+   "district": "madurai",
+   "type": "police",
+   "icon": "👮",
+   "name": "Madurai Police Station",
+   "lat": 9.936,
+   "lng": 78.114,
+   "phone": "100",
+   "open24": true
+  },
+  {
+   "id": "madurai-atm",
+   "district": "madurai",
+   "type": "atm",
+   "icon": "🏧",
+   "name": "ATM – Madurai",
+   "lat": 9.942,
+   "lng": 78.114,
+   "open24": true
+  },
+  {
+   "id": "mayiladuthurai-htl",
+   "district": "mayiladuthurai",
+   "type": "hotel",
+   "icon": "🏨",
+   "name": "Mayiladuthurai Comfort Inn",
+   "lat": 11.094,
+   "lng": 79.644,
+   "rating": 4.0,
+   "phone": "+91 90000 5695",
+   "note": "Rooms from ₹1,200 / night (sample)"
+  },
+  {
+   "id": "mayiladuthurai-hsp",
+   "district": "mayiladuthurai",
+   "type": "hospital",
+   "icon": "🏥",
+   "name": "Government Hospital, Mayiladuthurai",
+   "lat": 11.1,
+   "lng": 79.644,
+   "phone": "108",
+   "open24": true
+  },
+  {
+   "id": "mayiladuthurai-pol",
+   "district": "mayiladuthurai",
+   "type": "police",
+   "icon": "👮",
+   "name": "Mayiladuthurai Police Station",
+   "lat": 11.106,
+   "lng": 79.644,
+   "phone": "100",
+   "open24": true
+  },
+  {
+   "id": "mayiladuthurai-atm",
+   "district": "mayiladuthurai",
+   "type": "atm",
+   "icon": "🏧",
+   "name": "ATM – Mayiladuthurai",
+   "lat": 11.112,
+   "lng": 79.644,
+   "open24": true
+  },
+  {
+   "id": "nagapattinam-htl",
+   "district": "nagapattinam",
+   "type": "hotel",
+   "icon": "🏨",
+   "name": "Nagapattinam Comfort Inn",
+   "lat": 10.764,
+   "lng": 79.834,
+   "rating": 4.0,
+   "phone": "+91 90000 7847",
+   "note": "Rooms from ₹1,200 / night (sample)"
+  },
+  {
+   "id": "nagapattinam-hsp",
+   "district": "nagapattinam",
+   "type": "hospital",
+   "icon": "🏥",
+   "name": "Government Hospital, Nagapattinam",
+   "lat": 10.77,
+   "lng": 79.834,
+   "phone": "108",
+   "open24": true
+  },
+  {
+   "id": "nagapattinam-pol",
+   "district": "nagapattinam",
+   "type": "police",
+   "icon": "👮",
+   "name": "Nagapattinam Police Station",
+   "lat": 10.776,
+   "lng": 79.834,
+   "phone": "100",
+   "open24": true
+  },
+  {
+   "id": "nagapattinam-atm",
+   "district": "nagapattinam",
+   "type": "atm",
+   "icon": "🏧",
+   "name": "ATM – Nagapattinam",
+   "lat": 10.782,
+   "lng": 79.834,
+   "open24": true
+  },
+  {
+   "id": "namakkal-htl",
+   "district": "namakkal",
+   "type": "hotel",
+   "icon": "🏨",
+   "name": "Namakkal Comfort Inn",
+   "lat": 11.214,
+   "lng": 78.164,
+   "rating": 4.0,
+   "phone": "+91 90000 9593",
+   "note": "Rooms from ₹1,200 / night (sample)"
+  },
+  {
+   "id": "namakkal-hsp",
+   "district": "namakkal",
+   "type": "hospital",
+   "icon": "🏥",
+   "name": "Government Hospital, Namakkal",
+   "lat": 11.22,
+   "lng": 78.164,
+   "phone": "108",
+   "open24": true
+  },
+  {
+   "id": "namakkal-pol",
+   "district": "namakkal",
+   "type": "police",
+   "icon": "👮",
+   "name": "Namakkal Police Station",
+   "lat": 11.226,
+   "lng": 78.164,
+   "phone": "100",
+   "open24": true
+  },
+  {
+   "id": "namakkal-atm",
+   "district": "namakkal",
+   "type": "atm",
+   "icon": "🏧",
+   "name": "ATM – Namakkal",
+   "lat": 11.232,
+   "lng": 78.164,
+   "open24": true
+  },
+  {
+   "id": "nilgiris-htl",
+   "district": "nilgiris",
+   "type": "hotel",
+   "icon": "🏨",
+   "name": "Nilgiris (Ooty) Comfort Inn",
+   "lat": 11.404,
+   "lng": 76.694,
+   "rating": 4.0,
+   "phone": "+91 90000 9928",
+   "note": "Rooms from ₹1,200 / night (sample)"
+  },
+  {
+   "id": "nilgiris-hsp",
+   "district": "nilgiris",
+   "type": "hospital",
+   "icon": "🏥",
+   "name": "Government Hospital, Nilgiris (Ooty)",
+   "lat": 11.41,
+   "lng": 76.694,
+   "phone": "108",
+   "open24": true
+  },
+  {
+   "id": "nilgiris-pol",
+   "district": "nilgiris",
+   "type": "police",
+   "icon": "👮",
+   "name": "Nilgiris (Ooty) Police Station",
+   "lat": 11.416,
+   "lng": 76.694,
+   "phone": "100",
+   "open24": true
+  },
+  {
+   "id": "nilgiris-atm",
+   "district": "nilgiris",
+   "type": "atm",
+   "icon": "🏧",
+   "name": "ATM – Nilgiris (Ooty)",
+   "lat": 11.422,
+   "lng": 76.694,
+   "open24": true
+  },
+  {
+   "id": "perambalur-htl",
+   "district": "perambalur",
+   "type": "hotel",
+   "icon": "🏨",
+   "name": "Perambalur Comfort Inn",
+   "lat": 11.224,
+   "lng": 78.874,
+   "rating": 4.0,
+   "phone": "+91 90000 3444",
+   "note": "Rooms from ₹1,200 / night (sample)"
+  },
+  {
+   "id": "perambalur-hsp",
+   "district": "perambalur",
+   "type": "hospital",
+   "icon": "🏥",
+   "name": "Government Hospital, Perambalur",
+   "lat": 11.23,
+   "lng": 78.874,
+   "phone": "108",
+   "open24": true
+  },
+  {
+   "id": "perambalur-pol",
+   "district": "perambalur",
+   "type": "police",
+   "icon": "👮",
+   "name": "Perambalur Police Station",
+   "lat": 11.236,
+   "lng": 78.874,
+   "phone": "100",
+   "open24": true
+  },
+  {
+   "id": "perambalur-atm",
+   "district": "perambalur",
+   "type": "atm",
+   "icon": "🏧",
+   "name": "ATM – Perambalur",
+   "lat": 11.242,
+   "lng": 78.874,
+   "open24": true
+  },
+  {
+   "id": "pudukkottai-htl",
+   "district": "pudukkottai",
+   "type": "hotel",
+   "icon": "🏨",
+   "name": "Pudukkottai Comfort Inn",
+   "lat": 10.374,
+   "lng": 78.814,
+   "rating": 4.0,
+   "phone": "+91 90000 2742",
+   "note": "Rooms from ₹1,200 / night (sample)"
+  },
+  {
+   "id": "pudukkottai-hsp",
+   "district": "pudukkottai",
+   "type": "hospital",
+   "icon": "🏥",
+   "name": "Government Hospital, Pudukkottai",
+   "lat": 10.38,
+   "lng": 78.814,
+   "phone": "108",
+   "open24": true
+  },
+  {
+   "id": "pudukkottai-pol",
+   "district": "pudukkottai",
+   "type": "police",
+   "icon": "👮",
+   "name": "Pudukkottai Police Station",
+   "lat": 10.386,
+   "lng": 78.814,
+   "phone": "100",
+   "open24": true
+  },
+  {
+   "id": "pudukkottai-atm",
+   "district": "pudukkottai",
+   "type": "atm",
+   "icon": "🏧",
+   "name": "ATM – Pudukkottai",
+   "lat": 10.392,
+   "lng": 78.814,
+   "open24": true
+  },
+  {
+   "id": "ramanathapuram-htl",
+   "district": "ramanathapuram",
+   "type": "hotel",
+   "icon": "🏨",
+   "name": "Ramanathapuram Comfort Inn",
+   "lat": 9.364,
+   "lng": 78.824,
+   "rating": 4.0,
+   "phone": "+91 90000 8746",
+   "note": "Rooms from ₹1,200 / night (sample)"
+  },
+  {
+   "id": "ramanathapuram-hsp",
+   "district": "ramanathapuram",
+   "type": "hospital",
+   "icon": "🏥",
+   "name": "Government Hospital, Ramanathapuram",
+   "lat": 9.37,
+   "lng": 78.824,
+   "phone": "108",
+   "open24": true
+  },
+  {
+   "id": "ramanathapuram-pol",
+   "district": "ramanathapuram",
+   "type": "police",
+   "icon": "👮",
+   "name": "Ramanathapuram Police Station",
+   "lat": 9.376,
+   "lng": 78.824,
+   "phone": "100",
+   "open24": true
+  },
+  {
+   "id": "ramanathapuram-atm",
+   "district": "ramanathapuram",
+   "type": "atm",
+   "icon": "🏧",
+   "name": "ATM – Ramanathapuram",
+   "lat": 9.382,
+   "lng": 78.824,
+   "open24": true
+  },
+  {
+   "id": "ranipet-htl",
+   "district": "ranipet",
+   "type": "hotel",
+   "icon": "🏨",
+   "name": "Ranipet Comfort Inn",
+   "lat": 12.924,
+   "lng": 79.324,
+   "rating": 4.0,
+   "phone": "+91 90000 4984",
+   "note": "Rooms from ₹1,200 / night (sample)"
+  },
+  {
+   "id": "ranipet-hsp",
+   "district": "ranipet",
+   "type": "hospital",
+   "icon": "🏥",
+   "name": "Government Hospital, Ranipet",
+   "lat": 12.93,
+   "lng": 79.324,
+   "phone": "108",
+   "open24": true
+  },
+  {
+   "id": "ranipet-pol",
+   "district": "ranipet",
+   "type": "police",
+   "icon": "👮",
+   "name": "Ranipet Police Station",
+   "lat": 12.936,
+   "lng": 79.324,
+   "phone": "100",
+   "open24": true
+  },
+  {
+   "id": "ranipet-atm",
+   "district": "ranipet",
+   "type": "atm",
+   "icon": "🏧",
+   "name": "ATM – Ranipet",
+   "lat": 12.942,
+   "lng": 79.324,
+   "open24": true
+  },
+  {
+   "id": "salem-htl",
+   "district": "salem",
+   "type": "hotel",
+   "icon": "🏨",
+   "name": "Salem Comfort Inn",
+   "lat": 11.654,
+   "lng": 78.144,
+   "rating": 4.0,
+   "phone": "+91 90000 1463",
+   "note": "Rooms from ₹1,200 / night (sample)"
+  },
+  {
+   "id": "salem-hsp",
+   "district": "salem",
+   "type": "hospital",
+   "icon": "🏥",
+   "name": "Government Hospital, Salem",
+   "lat": 11.66,
+   "lng": 78.144,
+   "phone": "108",
+   "open24": true
+  },
+  {
+   "id": "salem-pol",
+   "district": "salem",
+   "type": "police",
+   "icon": "👮",
+   "name": "Salem Police Station",
+   "lat": 11.666,
+   "lng": 78.144,
+   "phone": "100",
+   "open24": true
+  },
+  {
+   "id": "salem-atm",
+   "district": "salem",
+   "type": "atm",
+   "icon": "🏧",
+   "name": "ATM – Salem",
+   "lat": 11.672,
+   "lng": 78.144,
+   "open24": true
+  },
+  {
+   "id": "sivaganga-htl",
+   "district": "sivaganga",
+   "type": "hotel",
+   "icon": "🏨",
+   "name": "Sivaganga Comfort Inn",
+   "lat": 9.844,
+   "lng": 78.474,
+   "rating": 4.0,
+   "phone": "+91 90000 6839",
+   "note": "Rooms from ₹1,200 / night (sample)"
+  },
+  {
+   "id": "sivaganga-hsp",
+   "district": "sivaganga",
+   "type": "hospital",
+   "icon": "🏥",
+   "name": "Government Hospital, Sivaganga",
+   "lat": 9.85,
+   "lng": 78.474,
+   "phone": "108",
+   "open24": true
+  },
+  {
+   "id": "sivaganga-pol",
+   "district": "sivaganga",
+   "type": "police",
+   "icon": "👮",
+   "name": "Sivaganga Police Station",
+   "lat": 9.856,
+   "lng": 78.474,
+   "phone": "100",
+   "open24": true
+  },
+  {
+   "id": "sivaganga-atm",
+   "district": "sivaganga",
+   "type": "atm",
+   "icon": "🏧",
+   "name": "ATM – Sivaganga",
+   "lat": 9.862,
+   "lng": 78.474,
+   "open24": true
+  },
+  {
+   "id": "tenkasi-htl",
+   "district": "tenkasi",
+   "type": "hotel",
+   "icon": "🏨",
+   "name": "Tenkasi Comfort Inn",
+   "lat": 8.954,
+   "lng": 77.304,
+   "rating": 4.0,
+   "phone": "+91 90000 8334",
+   "note": "Rooms from ₹1,200 / night (sample)"
+  },
+  {
+   "id": "tenkasi-hsp",
+   "district": "tenkasi",
+   "type": "hospital",
+   "icon": "🏥",
+   "name": "Government Hospital, Tenkasi",
+   "lat": 8.96,
+   "lng": 77.304,
+   "phone": "108",
+   "open24": true
+  },
+  {
+   "id": "tenkasi-pol",
+   "district": "tenkasi",
+   "type": "police",
+   "icon": "👮",
+   "name": "Tenkasi Police Station",
+   "lat": 8.966,
+   "lng": 77.304,
+   "phone": "100",
+   "open24": true
+  },
+  {
+   "id": "tenkasi-atm",
+   "district": "tenkasi",
+   "type": "atm",
+   "icon": "🏧",
+   "name": "ATM – Tenkasi",
+   "lat": 8.972,
+   "lng": 77.304,
+   "open24": true
+  },
+  {
+   "id": "thanjavur-htl",
+   "district": "thanjavur",
+   "type": "hotel",
+   "icon": "🏨",
+   "name": "Thanjavur Comfort Inn",
+   "lat": 10.784,
+   "lng": 79.134,
+   "rating": 4.0,
+   "phone": "+91 90000 9549",
+   "note": "Rooms from ₹1,200 / night (sample)"
+  },
+  {
+   "id": "thanjavur-hsp",
+   "district": "thanjavur",
+   "type": "hospital",
+   "icon": "🏥",
+   "name": "Government Hospital, Thanjavur",
+   "lat": 10.79,
+   "lng": 79.134,
+   "phone": "108",
+   "open24": true
+  },
+  {
+   "id": "thanjavur-pol",
+   "district": "thanjavur",
+   "type": "police",
+   "icon": "👮",
+   "name": "Thanjavur Police Station",
+   "lat": 10.796,
+   "lng": 79.134,
+   "phone": "100",
+   "open24": true
+  },
+  {
+   "id": "thanjavur-atm",
+   "district": "thanjavur",
+   "type": "atm",
+   "icon": "🏧",
+   "name": "ATM – Thanjavur",
+   "lat": 10.802,
+   "lng": 79.134,
+   "open24": true
+  },
+  {
+   "id": "theni-htl",
+   "district": "theni",
+   "type": "hotel",
+   "icon": "🏨",
+   "name": "Theni Comfort Inn",
+   "lat": 10.004,
+   "lng": 77.474,
+   "rating": 4.0,
+   "phone": "+91 90000 4213",
+   "note": "Rooms from ₹1,200 / night (sample)"
+  },
+  {
+   "id": "theni-hsp",
+   "district": "theni",
+   "type": "hospital",
+   "icon": "🏥",
+   "name": "Government Hospital, Theni",
+   "lat": 10.01,
+   "lng": 77.474,
+   "phone": "108",
+   "open24": true
+  },
+  {
+   "id": "theni-pol",
+   "district": "theni",
+   "type": "police",
+   "icon": "👮",
+   "name": "Theni Police Station",
+   "lat": 10.016,
+   "lng": 77.474,
+   "phone": "100",
+   "open24": true
+  },
+  {
+   "id": "theni-atm",
+   "district": "theni",
+   "type": "atm",
+   "icon": "🏧",
+   "name": "ATM – Theni",
+   "lat": 10.022,
+   "lng": 77.474,
+   "open24": true
+  },
+  {
+   "id": "thoothukudi-htl",
+   "district": "thoothukudi",
+   "type": "hotel",
+   "icon": "🏨",
+   "name": "Thoothukudi Comfort Inn",
+   "lat": 8.754,
+   "lng": 78.124,
+   "rating": 4.0,
+   "phone": "+91 90000 9710",
+   "note": "Rooms from ₹1,200 / night (sample)"
+  },
+  {
+   "id": "thoothukudi-hsp",
+   "district": "thoothukudi",
+   "type": "hospital",
+   "icon": "🏥",
+   "name": "Government Hospital, Thoothukudi",
+   "lat": 8.76,
+   "lng": 78.124,
+   "phone": "108",
+   "open24": true
+  },
+  {
+   "id": "thoothukudi-pol",
+   "district": "thoothukudi",
+   "type": "police",
+   "icon": "👮",
+   "name": "Thoothukudi Police Station",
+   "lat": 8.766,
+   "lng": 78.124,
+   "phone": "100",
+   "open24": true
+  },
+  {
+   "id": "thoothukudi-atm",
+   "district": "thoothukudi",
+   "type": "atm",
+   "icon": "🏧",
+   "name": "ATM – Thoothukudi",
+   "lat": 8.772,
+   "lng": 78.124,
+   "open24": true
+  },
+  {
+   "id": "tiruchirappalli-htl",
+   "district": "tiruchirappalli",
+   "type": "hotel",
+   "icon": "🏨",
+   "name": "Tiruchirappalli Comfort Inn",
+   "lat": 10.784,
+   "lng": 78.694,
+   "rating": 4.0,
+   "phone": "+91 90000 2633",
+   "note": "Rooms from ₹1,200 / night (sample)"
+  },
+  {
+   "id": "tiruchirappalli-hsp",
+   "district": "tiruchirappalli",
+   "type": "hospital",
+   "icon": "🏥",
+   "name": "Government Hospital, Tiruchirappalli",
+   "lat": 10.79,
+   "lng": 78.694,
+   "phone": "108",
+   "open24": true
+  },
+  {
+   "id": "tiruchirappalli-pol",
+   "district": "tiruchirappalli",
+   "type": "police",
+   "icon": "👮",
+   "name": "Tiruchirappalli Police Station",
+   "lat": 10.796,
+   "lng": 78.694,
+   "phone": "100",
+   "open24": true
+  },
+  {
+   "id": "tiruchirappalli-atm",
+   "district": "tiruchirappalli",
+   "type": "atm",
+   "icon": "🏧",
+   "name": "ATM – Tiruchirappalli",
+   "lat": 10.802,
+   "lng": 78.694,
+   "open24": true
+  },
+  {
+   "id": "tirunelveli-htl",
+   "district": "tirunelveli",
+   "type": "hotel",
+   "icon": "🏨",
+   "name": "Tirunelveli Comfort Inn",
+   "lat": 8.704,
+   "lng": 77.754,
+   "rating": 4.0,
+   "phone": "+91 90000 5125",
+   "note": "Rooms from ₹1,200 / night (sample)"
+  },
+  {
+   "id": "tirunelveli-hsp",
+   "district": "tirunelveli",
+   "type": "hospital",
+   "icon": "🏥",
+   "name": "Government Hospital, Tirunelveli",
+   "lat": 8.71,
+   "lng": 77.754,
+   "phone": "108",
+   "open24": true
+  },
+  {
+   "id": "tirunelveli-pol",
+   "district": "tirunelveli",
+   "type": "police",
+   "icon": "👮",
+   "name": "Tirunelveli Police Station",
+   "lat": 8.716,
+   "lng": 77.754,
+   "phone": "100",
+   "open24": true
+  },
+  {
+   "id": "tirunelveli-atm",
+   "district": "tirunelveli",
+   "type": "atm",
+   "icon": "🏧",
+   "name": "ATM – Tirunelveli",
+   "lat": 8.722,
+   "lng": 77.754,
+   "open24": true
+  },
+  {
+   "id": "tirupathur-htl",
+   "district": "tirupathur",
+   "type": "hotel",
+   "icon": "🏨",
+   "name": "Tirupathur Comfort Inn",
+   "lat": 12.494,
+   "lng": 78.564,
+   "rating": 4.0,
+   "phone": "+91 90000 8019",
+   "note": "Rooms from ₹1,200 / night (sample)"
+  },
+  {
+   "id": "tirupathur-hsp",
+   "district": "tirupathur",
+   "type": "hospital",
+   "icon": "🏥",
+   "name": "Government Hospital, Tirupathur",
+   "lat": 12.5,
+   "lng": 78.564,
+   "phone": "108",
+   "open24": true
+  },
+  {
+   "id": "tirupathur-pol",
+   "district": "tirupathur",
+   "type": "police",
+   "icon": "👮",
+   "name": "Tirupathur Police Station",
+   "lat": 12.506,
+   "lng": 78.564,
+   "phone": "100",
+   "open24": true
+  },
+  {
+   "id": "tirupathur-atm",
+   "district": "tirupathur",
+   "type": "atm",
+   "icon": "🏧",
+   "name": "ATM – Tirupathur",
+   "lat": 12.512,
+   "lng": 78.564,
+   "open24": true
+  },
+  {
+   "id": "tiruppur-htl",
+   "district": "tiruppur",
+   "type": "hotel",
+   "icon": "🏨",
+   "name": "Tiruppur Comfort Inn",
+   "lat": 11.104,
+   "lng": 77.334,
+   "rating": 4.0,
+   "phone": "+91 90000 6773",
+   "note": "Rooms from ₹1,200 / night (sample)"
+  },
+  {
+   "id": "tiruppur-hsp",
+   "district": "tiruppur",
+   "type": "hospital",
+   "icon": "🏥",
+   "name": "Government Hospital, Tiruppur",
+   "lat": 11.11,
+   "lng": 77.334,
+   "phone": "108",
+   "open24": true
+  },
+  {
+   "id": "tiruppur-pol",
+   "district": "tiruppur",
+   "type": "police",
+   "icon": "👮",
+   "name": "Tiruppur Police Station",
+   "lat": 11.116,
+   "lng": 77.334,
+   "phone": "100",
+   "open24": true
+  },
+  {
+   "id": "tiruppur-atm",
+   "district": "tiruppur",
+   "type": "atm",
+   "icon": "🏧",
+   "name": "ATM – Tiruppur",
+   "lat": 11.122,
+   "lng": 77.334,
+   "open24": true
+  },
+  {
+   "id": "tiruvallur-htl",
+   "district": "tiruvallur",
+   "type": "hotel",
+   "icon": "🏨",
+   "name": "Tiruvallur Comfort Inn",
+   "lat": 13.134,
+   "lng": 79.904,
+   "rating": 4.0,
+   "phone": "+91 90000 2885",
+   "note": "Rooms from ₹1,200 / night (sample)"
+  },
+  {
+   "id": "tiruvallur-hsp",
+   "district": "tiruvallur",
+   "type": "hospital",
+   "icon": "🏥",
+   "name": "Government Hospital, Tiruvallur",
+   "lat": 13.14,
+   "lng": 79.904,
+   "phone": "108",
+   "open24": true
+  },
+  {
+   "id": "tiruvallur-pol",
+   "district": "tiruvallur",
+   "type": "police",
+   "icon": "👮",
+   "name": "Tiruvallur Police Station",
+   "lat": 13.146,
+   "lng": 79.904,
+   "phone": "100",
+   "open24": true
+  },
+  {
+   "id": "tiruvallur-atm",
+   "district": "tiruvallur",
+   "type": "atm",
+   "icon": "🏧",
+   "name": "ATM – Tiruvallur",
+   "lat": 13.152,
+   "lng": 79.904,
+   "open24": true
+  },
+  {
+   "id": "tiruvannamalai-htl",
+   "district": "tiruvannamalai",
+   "type": "hotel",
+   "icon": "🏨",
+   "name": "Tiruvannamalai Comfort Inn",
+   "lat": 12.224,
+   "lng": 79.064,
+   "rating": 4.0,
+   "phone": "+91 90000 5888",
+   "note": "Rooms from ₹1,200 / night (sample)"
+  },
+  {
+   "id": "tiruvannamalai-hsp",
+   "district": "tiruvannamalai",
+   "type": "hospital",
+   "icon": "🏥",
+   "name": "Government Hospital, Tiruvannamalai",
+   "lat": 12.23,
+   "lng": 79.064,
+   "phone": "108",
+   "open24": true
+  },
+  {
+   "id": "tiruvannamalai-pol",
+   "district": "tiruvannamalai",
+   "type": "police",
+   "icon": "👮",
+   "name": "Tiruvannamalai Police Station",
+   "lat": 12.236,
+   "lng": 79.064,
+   "phone": "100",
+   "open24": true
+  },
+  {
+   "id": "tiruvannamalai-atm",
+   "district": "tiruvannamalai",
+   "type": "atm",
+   "icon": "🏧",
+   "name": "ATM – Tiruvannamalai",
+   "lat": 12.242,
+   "lng": 79.064,
+   "open24": true
+  },
+  {
+   "id": "tiruvarur-htl",
+   "district": "tiruvarur",
+   "type": "hotel",
+   "icon": "🏨",
+   "name": "Tiruvarur Comfort Inn",
+   "lat": 10.764,
+   "lng": 79.634,
+   "rating": 4.0,
+   "phone": "+91 90000 3228",
+   "note": "Rooms from ₹1,200 / night (sample)"
+  },
+  {
+   "id": "tiruvarur-hsp",
+   "district": "tiruvarur",
+   "type": "hospital",
+   "icon": "🏥",
+   "name": "Government Hospital, Tiruvarur",
+   "lat": 10.77,
+   "lng": 79.634,
+   "phone": "108",
+   "open24": true
+  },
+  {
+   "id": "tiruvarur-pol",
+   "district": "tiruvarur",
+   "type": "police",
+   "icon": "👮",
+   "name": "Tiruvarur Police Station",
+   "lat": 10.776,
+   "lng": 79.634,
+   "phone": "100",
+   "open24": true
+  },
+  {
+   "id": "tiruvarur-atm",
+   "district": "tiruvarur",
+   "type": "atm",
+   "icon": "🏧",
+   "name": "ATM – Tiruvarur",
+   "lat": 10.782,
+   "lng": 79.634,
+   "open24": true
+  },
+  {
+   "id": "vellore-htl",
+   "district": "vellore",
+   "type": "hotel",
+   "icon": "🏨",
+   "name": "Vellore Comfort Inn",
+   "lat": 12.914,
+   "lng": 79.124,
+   "rating": 4.0,
+   "phone": "+91 90000 5059",
+   "note": "Rooms from ₹1,200 / night (sample)"
+  },
+  {
+   "id": "vellore-hsp",
+   "district": "vellore",
+   "type": "hospital",
+   "icon": "🏥",
+   "name": "Government Hospital, Vellore",
+   "lat": 12.92,
+   "lng": 79.124,
+   "phone": "108",
+   "open24": true
+  },
+  {
+   "id": "vellore-pol",
+   "district": "vellore",
+   "type": "police",
+   "icon": "👮",
+   "name": "Vellore Police Station",
+   "lat": 12.926,
+   "lng": 79.124,
+   "phone": "100",
+   "open24": true
+  },
+  {
+   "id": "vellore-atm",
+   "district": "vellore",
+   "type": "atm",
+   "icon": "🏧",
+   "name": "ATM – Vellore",
+   "lat": 12.932,
+   "lng": 79.124,
+   "open24": true
+  },
+  {
+   "id": "viluppuram-htl",
+   "district": "viluppuram",
+   "type": "hotel",
+   "icon": "🏨",
+   "name": "Viluppuram Comfort Inn",
+   "lat": 11.934,
+   "lng": 79.484,
+   "rating": 4.0,
+   "phone": "+91 90000 7998",
+   "note": "Rooms from ₹1,200 / night (sample)"
+  },
+  {
+   "id": "viluppuram-hsp",
+   "district": "viluppuram",
+   "type": "hospital",
+   "icon": "🏥",
+   "name": "Government Hospital, Viluppuram",
+   "lat": 11.94,
+   "lng": 79.484,
+   "phone": "108",
+   "open24": true
+  },
+  {
+   "id": "viluppuram-pol",
+   "district": "viluppuram",
+   "type": "police",
+   "icon": "👮",
+   "name": "Viluppuram Police Station",
+   "lat": 11.946,
+   "lng": 79.484,
+   "phone": "100",
+   "open24": true
+  },
+  {
+   "id": "viluppuram-atm",
+   "district": "viluppuram",
+   "type": "atm",
+   "icon": "🏧",
+   "name": "ATM – Viluppuram",
+   "lat": 11.952,
+   "lng": 79.484,
+   "open24": true
+  },
+  {
+   "id": "virudhunagar-htl",
+   "district": "virudhunagar",
+   "type": "hotel",
+   "icon": "🏨",
+   "name": "Virudhunagar (Rajapalayam) Comfort Inn",
+   "lat": 9.574,
+   "lng": 77.954,
+   "rating": 4.0,
+   "phone": "+91 90000 7608",
+   "note": "Rooms from ₹1,200 / night (sample)"
+  },
+  {
+   "id": "virudhunagar-hsp",
+   "district": "virudhunagar",
+   "type": "hospital",
+   "icon": "🏥",
+   "name": "Government Hospital, Virudhunagar (Rajapalayam)",
+   "lat": 9.58,
+   "lng": 77.954,
+   "phone": "108",
+   "open24": true
+  },
+  {
+   "id": "virudhunagar-pol",
+   "district": "virudhunagar",
+   "type": "police",
+   "icon": "👮",
+   "name": "Virudhunagar (Rajapalayam) Police Station",
+   "lat": 9.586,
+   "lng": 77.954,
+   "phone": "100",
+   "open24": true
+  },
+  {
+   "id": "virudhunagar-atm",
+   "district": "virudhunagar",
+   "type": "atm",
+   "icon": "🏧",
+   "name": "ATM – Virudhunagar (Rajapalayam)",
+   "lat": 9.592,
+   "lng": 77.954,
+   "open24": true
+  }
+ ],
+ "helplines": [
+  {
+   "key": "allInOne",
+   "number": "112",
+   "icon": "🆘",
+   "big": true
+  },
+  {
+   "key": "ambulance",
+   "number": "108",
+   "icon": "🚑"
+  },
+  {
+   "key": "police",
+   "number": "100",
+   "icon": "🚓"
+  },
+  {
+   "key": "fire",
+   "number": "101",
+   "icon": "🚒"
+  },
+  {
+   "key": "tourist",
+   "number": "1363",
+   "icon": "🧳"
+  },
+  {
+   "key": "women",
+   "number": "1091",
+   "icon": "👩"
+  }
+ ]
+}
